@@ -1,4 +1,4 @@
-**<div align="center">
+<div align="center">
 
 <!-- Top Waving Hero Banner -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:7c3aed&height=210&section=header&text=Prakhar%20Purwar&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Analytics%20Engineering&descAlignY=60&descSize=17" alt="Prakhar Purwar Header" />
@@ -16,10 +16,11 @@
 [![Resume](https://img.shields.io/badge/Resume-00C853?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/13U5DjmTdKeXYO692snkqfoHPQh2G2B_2/view?usp=sharing)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:purwarprakhar00@gmail.com)
 
-<!-- Live GitHub Counters -->
+<!-- Live GitHub Counters (Powered by Shields.io CDN - 100% Uptime) -->
 ![Profile Views](https://komarev.com/ghpvc/?username=PrakharPurwar12&label=Profile+Views&color=0284c7&style=flat-square)
 ![Followers](https://img.shields.io/github/followers/PrakharPurwar12?label=Followers&style=flat-square&color=7c3aed&logo=github)
 ![Stars](https://img.shields.io/github/stars/PrakharPurwar12?label=Total+Stars&style=flat-square&color=00C853&logo=github)
+![Public Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FPrakharPurwar12&query=%24.public_repos&label=Public+Repos&color=0ea5e9&style=flat-square&logo=github)
 
 <br/>
 
@@ -170,28 +171,16 @@ Full-stack expense-splitting utility alongside interactive KPI reporting.
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=PrakharPurwar12&show_icons=true&count_private=true&hide_border=true&theme=radical&cache_seconds=1800" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=PrakharPurwar12&show_icons=true&count_private=true&hide_border=true&theme=graywhite&cache_seconds=1800" />
-  <img height="185" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=PrakharPurwar12&show_icons=true&count_private=true&hide_border=true&theme=radical&cache_seconds=1800" />
-</picture>
-&nbsp;
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=PrakharPurwar12&layout=compact&langs_count=6&hide_border=true&theme=radical&cache_seconds=1800" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=PrakharPurwar12&layout=compact&langs_count=6&hide_border=true&theme=graywhite&cache_seconds=1800" />
-  <img height="185" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PrakharPurwar12&layout=compact&langs_count=6&hide_border=true&theme=radical&cache_seconds=1800" />
-</picture>
-
-<br/>
-
+<!-- Contribution Streak Stats (Reliable Demolab Endpoint) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=PrakharPurwar12&theme=neon&hide_border=true" />
   <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=PrakharPurwar12&theme=default&hide_border=true&background=ffffff&ring=7C3AED&fire=FF6B6B" />
-  <img width="65%" alt="Streak Stats" src="https://streak-stats.demolab.com/?user=PrakharPurwar12&theme=neon&hide_border=true" />
+  <img width="68%" alt="Streak Stats" src="https://streak-stats.demolab.com/?user=PrakharPurwar12&theme=neon&hide_border=true" />
 </picture>
 
-<br/>
+<br/><br/>
 
+<!-- Contribution Snake Animation (Hosted Directly on Your GitHub Repo) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PrakharPurwar12/PrakharPurwar12/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PrakharPurwar12/PrakharPurwar12/output/github-contribution-grid-snake.svg" />
@@ -221,10 +210,9 @@ Full-stack expense-splitting utility alongside interactive KPI reporting.
 
 <div align="center">
 
-<!-- Dynamic Programming Quote Widget -->
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Daily Dev Quote" />
+> *"Without data, you're just another person with an opinion."* — **W. Edwards Deming**
 
-<br/><br/>
+<br/>
 
 **Interested in collaborating on Data Science, ML, or Analytics projects?**
 
@@ -239,4 +227,3 @@ Full-stack expense-splitting utility alongside interactive KPI reporting.
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:7c3aed&height=110&section=footer&text=Thanks%20for%20visiting!%20%E2%AD%90%20Star%20a%20repo%20if%20you%20found%20it%20helpful&fontSize=16&fontColor=ffffff&fontAlignY=65" alt="Footer Banner" />
 
 </div>
-**
