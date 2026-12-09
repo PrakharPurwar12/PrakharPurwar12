@@ -1,4 +1,4 @@
-<div align="center">
+**<div align="center">
 
 <!-- Top Waving Hero Banner -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:7c3aed&height=210&section=header&text=Prakhar%20Purwar&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Analytics%20Engineering&descAlignY=60&descSize=17" alt="Prakhar Purwar Header" />
@@ -239,3 +239,4 @@ Full-stack expense-splitting utility alongside interactive KPI reporting.
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:7c3aed&height=110&section=footer&text=Thanks%20for%20visiting!%20%E2%AD%90%20Star%20a%20repo%20if%20you%20found%20it%20helpful&fontSize=16&fontColor=ffffff&fontAlignY=65" alt="Footer Banner" />
 
 </div>
+**
