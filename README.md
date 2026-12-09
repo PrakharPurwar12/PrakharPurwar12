@@ -37,7 +37,7 @@ I am a final-year **B.Tech Computer Science and Engineering** student at **Lovel
 
 - **Core Focus:** Predictive modeling, exploratory data analysis (EDA), business intelligence, and multi-agent AI workflows
 - **Engineering Practice:** Shipping ML models behind Django REST APIs, Streamlit dashboards, Apache Spark pipelines, and Dockerized services
-- **Problem Solving:** 450+ DSA problems solved across LeetCode, Code360, and GeeksforGeeks
+- **Problem Solving:** 670+ DSA problems solved across LeetCode (Knight, 1,884 rating), Code360, and GeeksforGeeks
 - **Availability:** Final-year placement candidate open to **Data Science, ML Engineering, and Data Analytics** roles
 
 ```python
@@ -192,7 +192,7 @@ class PrakharPurwar:
 - **Responsive Web Design** — *FreeCodeCamp* (Nov 2023)
 
 ### Coding Platforms
-- **LeetCode:** 200+ Problems Solved ([Profile](https://leetcode.com/u/eZci8M0apV/))
+- **LeetCode:** 422 Problems Solved (139 Easy · 202 Medium · 81 Hard) · **Knight** (1,884 Rating, Top 5.24%) ([Profile](https://leetcode.com/u/eZci8M0apV/))
 - **Code360:** 175+ Problems Solved ([Profile](https://www.naukri.com/code360/profile/41cdd315-1bab-44cc-b4ea-1193ceececbd))
 - **GeeksforGeeks:** 75+ Problems Solved
 
