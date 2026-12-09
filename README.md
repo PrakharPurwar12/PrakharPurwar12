@@ -256,7 +256,13 @@ class PrakharPurwar:
 
 ### Recent Repository Updates
 
-_Recent repository activity will populate automatically on the next GitHub Actions sync._
+| Repository | Primary Language | Stars | Last Pushed |
+| :--- | :--- | --: | :--- |
+| [INT333-DevOps-Advanced-Configuration-management](https://github.com/PrakharPurwar12/INT333-DevOps-Advanced-Configuration-management) | — | 0 | 2026-12-09 |
+| [Programming_Practice](https://github.com/PrakharPurwar12/Programming_Practice) | Jupyter Notebook | 2 | 2026-12-09 |
+| [FairSplit](https://github.com/PrakharPurwar12/FairSplit) | JavaScript | 2 | 2026-11-30 |
+| [Car-Price-Prediction-Model](https://github.com/PrakharPurwar12/Car-Price-Prediction-Model) | Jupyter Notebook | 2 | 2026-11-17 |
+| [loan-underwriting-agents](https://github.com/PrakharPurwar12/loan-underwriting-agents) | Python | 0 | 2026-11-13 |
 
 <img width="100%" src="./assets/section-divider.svg" alt="" />
 
