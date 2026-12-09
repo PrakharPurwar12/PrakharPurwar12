@@ -11,10 +11,12 @@ Generates all custom dark-theme SVG assets from data/profile.json and data/proje
 import html
 import json
 import os
+import xml.etree.ElementTree as ET
 
 PROFILE_PATH = os.path.join("data", "profile.json")
 PROJECTS_PATH = os.path.join("data", "projects.json")
 ASSETS_DIR = "assets"
+BANNER_TEMPLATE_PATH = os.path.join("assets", "templates", "banner.template.svg")
 
 FONT_SANS = "'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif"
 FONT_MONO = "'JetBrains Mono', 'Fira Code', Consolas, monospace"
@@ -31,131 +33,34 @@ def truncate(text: str, limit: int) -> str:
 def generate_banner(profile: dict) -> str:
     manual = profile["manual"]
     gh = profile["auto"]["github"]
-    name = esc(manual["name"].upper())
-    headline = esc(manual["headline"])
-    tagline = esc(manual["tagline"])
-    repos = int(gh.get("public_repos", 0))
-    stars = int(gh.get("total_stars", 0))
-    synced = esc((gh.get("last_updated") or "")[:10])
-    status_suffix = " (stale)" if gh.get("status") == "stale" else ""
+    focus_list = manual.get("banner_focus_areas", ["Data Science", "Machine Learning", "AI"])
+    focus_str = " · ".join(focus_list).upper()
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="100%" height="100%" role="img" aria-label="{esc(manual['name'])} — {headline}">
-  <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B1220" />
-      <stop offset="55%" stop-color="#0F172A" />
-      <stop offset="100%" stop-color="#111827" />
-    </linearGradient>
-    <radialGradient id="glowBlue" cx="74%" cy="46%" r="42%">
-      <stop offset="0%" stop-color="#4F8CFF" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#0B1220" stop-opacity="0" />
-    </radialGradient>
-    <radialGradient id="glowViolet" cx="85%" cy="62%" r="36%">
-      <stop offset="0%" stop-color="#7C5CFC" stop-opacity="0.24" />
-      <stop offset="100%" stop-color="#111827" stop-opacity="0" />
-    </radialGradient>
-    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#4F8CFF" />
-      <stop offset="55%" stop-color="#7C5CFC" />
-      <stop offset="100%" stop-color="#4F8CFF" stop-opacity="0.1" />
-    </linearGradient>
-    <linearGradient id="curveFill" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#4F8CFF" stop-opacity="0.3" />
-      <stop offset="100%" stop-color="#7C5CFC" stop-opacity="0.0" />
-    </linearGradient>
-    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="3" result="blur" />
-      <feMerge>
-        <feMergeNode in="blur" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
-    </filter>
-    <pattern id="techGrid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1F2937" stroke-width="0.8" stroke-opacity="0.6" />
-    </pattern>
-    <path id="e1" d="M 760 130 L 860 96" />
-    <path id="e2" d="M 760 205 L 860 168" />
-    <path id="e3" d="M 760 280 L 860 242" />
-    <path id="e4" d="M 860 96 L 950 170" />
-    <path id="e5" d="M 860 168 L 950 240" />
-    <path id="e6" d="M 950 170 L 1030 205" />
-    <path id="e7" d="M 950 240 L 1030 205" />
-  </defs>
+    raw_ts = gh.get("last_updated") or ""
+    synced_at = raw_ts.replace("T", " ").replace("Z", " UTC") if raw_ts else "Pending sync"
+    if gh.get("status") == "stale":
+        synced_at += " (cached)"
 
-  <rect width="1280" height="400" rx="16" fill="url(#bgGrad)" />
-  <rect width="1280" height="400" rx="16" fill="url(#techGrid)" />
-  <rect width="1280" height="400" rx="16" fill="url(#glowBlue)" />
-  <rect width="1280" height="400" rx="16" fill="url(#glowViolet)" />
-  <rect x="64" y="42" width="168" height="3" rx="1.5" fill="url(#accentLine)" />
-  <rect x="0" y="397" width="1280" height="3" fill="url(#accentLine)" opacity="0.75" />
+    with open(BANNER_TEMPLATE_PATH, "r", encoding="utf-8") as f:
+        tpl = f.read()
 
-  <g transform="translate(64, 98)">
-    <circle cx="7" cy="-5" r="4.5" fill="#4F8CFF" filter="url(#softGlow)">
-      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite" />
-    </circle>
-    <text x="22" y="0" font-family="{FONT_MONO}" font-size="13" font-weight="600" fill="#4F8CFF" letter-spacing="1.6">AI · ML · DATA SCIENCE PORTFOLIO</text>
-    <text x="0" y="68" font-family="{FONT_SANS}" font-size="52" font-weight="800" fill="#F8FAFC" letter-spacing="0.5">{name}</text>
-    <text x="2" y="108" font-family="{FONT_SANS}" font-size="21" font-weight="600" fill="#93C5FD">{headline}</text>
-    <text x="2" y="142" font-family="{FONT_SANS}" font-size="16" fill="#94A3B8">{tagline}</text>
-
-    <g transform="translate(0, 174)">
-      <rect x="0" y="0" width="170" height="32" rx="16" fill="#1F2937" stroke="#4F8CFF" stroke-opacity="0.45" />
-      <text x="85" y="20.5" text-anchor="middle" font-family="{FONT_MONO}" font-size="12.5" fill="#E2E8F0">B.Tech CSE @ LPU</text>
-
-      <rect x="184" y="0" width="152" height="32" rx="16" fill="#1F2937" stroke="#7C5CFC" stroke-opacity="0.45" />
-      <text x="260" y="20.5" text-anchor="middle" font-family="{FONT_MONO}" font-size="12.5" fill="#E2E8F0">{repos} Public Repos</text>
-
-      <rect x="350" y="0" width="120" height="32" rx="16" fill="#1F2937" stroke="#4F8CFF" stroke-opacity="0.45" />
-      <text x="410" y="20.5" text-anchor="middle" font-family="{FONT_MONO}" font-size="12.5" fill="#E2E8F0">{stars} Stars</text>
-    </g>
-
-    <text x="2" y="240" font-family="{FONT_MONO}" font-size="12" fill="#64748B">github.com/{esc(manual['username'])}  //  Synced {synced}{esc(status_suffix)}</text>
-  </g>
-
-  <g>
-    <path d="M 970 308 C 1030 308, 1060 128, 1120 128 C 1180 128, 1210 308, 1264 308 Z" fill="url(#curveFill)" />
-    <path d="M 970 308 C 1030 308, 1060 128, 1120 128 C 1180 128, 1210 308, 1264 308" fill="none" stroke="#4F8CFF" stroke-width="2" filter="url(#softGlow)" />
-    <path d="M 960 284 Q 1090 250, 1236 120" fill="none" stroke="#7C5CFC" stroke-width="1.8" stroke-dasharray="6 5" opacity="0.8">
-      <animate attributeName="stroke-dashoffset" values="0;-22" dur="2.6s" repeatCount="indefinite" />
-    </path>
-    <g stroke="#4F8CFF" stroke-width="1.2" stroke-opacity="0.28">
-      <line x1="760" y1="130" x2="860" y2="96" />
-      <line x1="760" y1="130" x2="860" y2="168" />
-      <line x1="760" y1="205" x2="860" y2="96" />
-      <line x1="760" y1="205" x2="860" y2="168" />
-      <line x1="760" y1="205" x2="860" y2="242" />
-      <line x1="760" y1="280" x2="860" y2="168" />
-      <line x1="760" y1="280" x2="860" y2="242" />
-      <line x1="860" y1="96" x2="950" y2="170" stroke="#7C5CFC" />
-      <line x1="860" y1="168" x2="950" y2="170" stroke="#7C5CFC" />
-      <line x1="860" y1="168" x2="950" y2="240" stroke="#7C5CFC" />
-      <line x1="860" y1="242" x2="950" y2="240" stroke="#7C5CFC" />
-      <line x1="950" y1="170" x2="1030" y2="205" stroke="#7C5CFC" stroke-width="1.5" />
-      <line x1="950" y1="240" x2="1030" y2="205" stroke="#7C5CFC" stroke-width="1.5" />
-    </g>
-    <g filter="url(#softGlow)">
-      <circle r="3" fill="#4F8CFF"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#e1" /></animateMotion></circle>
-      <circle r="3" fill="#4F8CFF"><animateMotion dur="2.4s" begin="0.7s" repeatCount="indefinite"><mpath href="#e2" /></animateMotion></circle>
-      <circle r="3" fill="#4F8CFF"><animateMotion dur="2.4s" begin="1.3s" repeatCount="indefinite"><mpath href="#e3" /></animateMotion></circle>
-      <circle r="3" fill="#7C5CFC"><animateMotion dur="2.2s" begin="0.4s" repeatCount="indefinite"><mpath href="#e4" /></animateMotion></circle>
-      <circle r="3" fill="#7C5CFC"><animateMotion dur="2.2s" begin="1.1s" repeatCount="indefinite"><mpath href="#e5" /></animateMotion></circle>
-      <circle r="3.2" fill="#93C5FD"><animateMotion dur="1.9s" begin="0.8s" repeatCount="indefinite"><mpath href="#e6" /></animateMotion></circle>
-      <circle r="3.2" fill="#93C5FD"><animateMotion dur="1.9s" begin="1.6s" repeatCount="indefinite"><mpath href="#e7" /></animateMotion></circle>
-    </g>
-    <g filter="url(#softGlow)">
-      <circle cx="760" cy="130" r="6.5" fill="#0B1220" stroke="#4F8CFF" stroke-width="2" />
-      <circle cx="760" cy="205" r="6.5" fill="#0B1220" stroke="#4F8CFF" stroke-width="2" />
-      <circle cx="760" cy="280" r="6.5" fill="#0B1220" stroke="#4F8CFF" stroke-width="2" />
-      <circle cx="860" cy="96" r="7" fill="#0B1220" stroke="#4F8CFF" stroke-width="2" />
-      <circle cx="860" cy="168" r="7" fill="#0B1220" stroke="#607BFF" stroke-width="2" />
-      <circle cx="860" cy="242" r="7" fill="#0B1220" stroke="#7C5CFC" stroke-width="2" />
-      <circle cx="950" cy="170" r="7.5" fill="#0B1220" stroke="#7C5CFC" stroke-width="2.2" />
-      <circle cx="950" cy="240" r="7.5" fill="#0B1220" stroke="#7C5CFC" stroke-width="2.2" />
-      <circle cx="1030" cy="205" r="8.5" fill="#1F2937" stroke="#93C5FD" stroke-width="2.4" />
-    </g>
-  </g>
-</svg>
-"""
+    replacements = {
+        "{{ARIA_LABEL}}": esc(f"{manual['name']} — {manual['headline']}"),
+        "{{FONT_MONO}}": FONT_MONO,
+        "{{FONT_SANS}}": FONT_SANS,
+        "{{FOCUS_AREAS}}": esc(focus_str),
+        "{{NAME}}": esc(manual["name"].upper()),
+        "{{HEADLINE}}": esc(manual["headline"]),
+        "{{TAGLINE}}": esc(manual["tagline"]),
+        "{{PUBLIC_REPOS}}": esc(int(gh.get("public_repos", 0))),
+        "{{TOTAL_STARS}}": esc(int(gh.get("total_stars", 0))),
+        "{{FOLLOWERS}}": esc(int(gh.get("followers", 0))),
+        "{{USERNAME}}": esc(manual["username"]),
+        "{{SYNCED_AT}}": esc(synced_at),
+    }
+    for token, val in replacements.items():
+        tpl = tpl.replace(token, val)
+    return tpl
 
 
 def generate_stats_dashboard(profile: dict) -> str:
@@ -344,6 +249,18 @@ def generate_project_card(proj: dict) -> str:
 
 def write_svg(filename: str, content: str) -> None:
     path = os.path.join(ASSETS_DIR, filename)
+    try:
+        ET.fromstring(content)
+    except ET.ParseError as exc:
+        print(f"[generate_svgs] WARN: XML validation failed for {filename} ({exc}); preserving previous file.")
+        return
+
+    if os.path.exists(path):
+        with open(path, "r", encoding="utf-8") as existing:
+            if existing.read() == content:
+                print(f"[generate_svgs] Unchanged {path}")
+                return
+
     with open(path, "w", encoding="utf-8") as f:
         f.write(content)
     print(f"[generate_svgs] Wrote {path}")

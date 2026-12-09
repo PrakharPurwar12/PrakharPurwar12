@@ -4,6 +4,11 @@
     "username": "PrakharPurwar12",
     "headline": "Data Science · Machine Learning · Software Engineering",
     "tagline": "Building intelligent, scalable and data-driven systems.",
+    "banner_focus_areas": [
+      "Predictive Modeling",
+      "Multi-Agent AI",
+      "Spark & Analytics"
+    ],
     "education": "B.Tech in Computer Science and Engineering, Lovely Professional University (LPU)",
     "stage": "Final-year placement candidate",
     "location": "India",
