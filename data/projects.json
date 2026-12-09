@@ -1,0 +1,200 @@
+{
+  "projects": [
+    {
+      "id": "fairsplit",
+      "repo": "FairSplit",
+      "title": "FairSplit — Workload Balancing & Risk Intelligence Platform",
+      "tagline": "Heuristic task allocation, ML delivery risk prediction & AWS monitoring",
+      "accent_primary": "#4F8CFF",
+      "accent_secondary": "#7C5CFC",
+      "problem": "Engineering teams suffer from uneven task distribution, skill-to-task mismatches, and late sprint bottleneck detection.",
+      "solution": "Combines a multi-criteria heuristic allocation engine with a Scikit-learn Random Forest delivery risk predictor and automated Nagios-to-Ansible container remediation.",
+      "architecture": "React 19 SPA -> Django 6 / DRF 3.15 API -> PostgreSQL 16 + RandomForestClassifier -> Docker Compose -> AWS EC2 (Terraform, Puppet 8, Ansible 2.16, Nagios Core 4 + NRPE)",
+      "tech": [
+        "Python",
+        "Scikit-learn",
+        "Django REST",
+        "PostgreSQL",
+        "React 19",
+        "Docker",
+        "Ansible"
+      ],
+      "metrics": "Random Forest risk classifier + heuristic fairness engine + automated NRPE/Ansible container remediation",
+      "diagram": "assets/arch-fairsplit.svg",
+      "card_svg": "assets/card-fairsplit.svg",
+      "screenshot": "https://raw.githubusercontent.com/PrakharPurwar12/FairSplit/main/frontend/public/assets/hero/analytics_dashboard.png",
+      "repo_url": "https://github.com/PrakharPurwar12/FairSplit",
+      "demo_url": "https://fair-split-5w3v.vercel.app/",
+      "auto": {
+        "stars": 2,
+        "forks": 0,
+        "language": "JavaScript",
+        "updated_at": "2026-11-30",
+        "demo_status": "online",
+        "last_checked": "2026-12-09T17:53:30Z"
+      }
+    },
+    {
+      "id": "carintel",
+      "repo": "Car-Price-Prediction-Model",
+      "title": "CarIntel — Distributed Vehicle Market Intelligence",
+      "tagline": "Apache Spark ETL, Spark MLlib valuation & Scala GraphX network analytics",
+      "accent_primary": "#06B6D4",
+      "accent_secondary": "#4F8CFF",
+      "problem": "Secondary vehicle pricing suffers from noisy, mixed-unit listings and category-leakage crashes in single-node pipelines.",
+      "solution": "Evolved an initial ~93% R² Scikit-learn Streamlit prototype into a distributed Apache Spark 4.2.0 platform with Parquet ETL, Spark MLlib regression, and Scala GraphX PageRank.",
+      "architecture": "Raw CSV (8,148 rows) -> PySpark ETL (6,946 clean Parquet) -> Spark SQL + Scala GraphX + Spark MLlib -> 4-Page Streamlit Dashboard",
+      "tech": [
+        "PySpark",
+        "Spark MLlib",
+        "Scala GraphX",
+        "Random Forest",
+        "Streamlit",
+        "Pytest"
+      ],
+      "metrics": "0.9000 Test R² (0.9620 Train R²) · ₹147,816 RMSE · 6,985 GraphX vertices · 12 passing Pytest tests",
+      "diagram": "assets/arch-carintel.svg",
+      "card_svg": "assets/card-carintel.svg",
+      "screenshot": "https://raw.githubusercontent.com/PrakharPurwar12/Car-Price-Prediction-Model/main/reports/figures/out_1_dashboard_main.png",
+      "repo_url": "https://github.com/PrakharPurwar12/Car-Price-Prediction-Model",
+      "demo_url": null,
+      "auto": {
+        "stars": 2,
+        "forks": 0,
+        "language": "Jupyter Notebook",
+        "updated_at": "2026-11-17",
+        "demo_status": "n/a",
+        "last_checked": "2026-12-09T17:53:30Z"
+      }
+    },
+    {
+      "id": "loan-agents",
+      "repo": "loan-underwriting-agents",
+      "title": "Loan Underwriting Agents — Multi-Agent AI Engine",
+      "tagline": "Semantic Kernel orchestration with deterministic financial policy guardrails",
+      "accent_primary": "#7C5CFC",
+      "accent_secondary": "#06B6D4",
+      "problem": "Pure LLM underwriting pipelines are non-deterministic, prone to arithmetic hallucinations, and difficult to audit.",
+      "solution": "Manager-worker multi-agent system separating optional Groq/regex field extraction from deterministic Python EMI, 40% affordability, and credit-history rules.",
+      "architecture": "Raw Application -> Underwriting Manager -> 5 Specialist Agents (Document, EMI, Affordability, Credit, Counter-Offer) -> Pydantic State + SHA-256 Run Log",
+      "tech": [
+        "Python",
+        "Semantic Kernel",
+        "Pydantic",
+        "Groq API",
+        "Pytest"
+      ],
+      "metrics": "5 specialist agents · SHA-256 hash-chained audit log · 11 passing offline scenario tests",
+      "diagram": "assets/arch-loan-agents.svg",
+      "card_svg": "assets/card-loan-agents.svg",
+      "screenshot": null,
+      "repo_url": "https://github.com/PrakharPurwar12/loan-underwriting-agents",
+      "demo_url": null,
+      "auto": {
+        "stars": 0,
+        "forks": 0,
+        "language": "Python",
+        "updated_at": "2026-11-13",
+        "demo_status": "n/a",
+        "last_checked": "2026-12-09T17:53:30Z"
+      }
+    },
+    {
+      "id": "powerbi-retail",
+      "repo": "powerBi-project",
+      "title": "Retail Sales Performance Dashboard — Power BI",
+      "tagline": "Multi-year BI modeling across 293K transactions and 87K customers",
+      "accent_primary": "#4F8CFF",
+      "accent_secondary": "#38BDF8",
+      "problem": "Static spreadsheets hide multi-year seasonality, Pareto product concentration, and customer-segment profitability.",
+      "solution": "Built a 4-page interactive Power BI dashboard (Executive Overview, Customer Details Drillthrough, Product Insights, Business Recommendations) for 2023–2025.",
+      "architecture": "CSV Retail Data -> Power Query ETL -> Flat-Table Analytical Model + DAX Measures -> 4-Page Power BI Dashboard",
+      "tech": [
+        "Power BI",
+        "Power Query",
+        "DAX",
+        "Data Modeling",
+        "Excel"
+      ],
+      "metrics": "293K transactions · 87K unique customers · 410.47M revenue · 3.16 avg rating",
+      "diagram": null,
+      "card_svg": "assets/card-powerbi.svg",
+      "screenshot": null,
+      "repo_url": "https://github.com/PrakharPurwar12/powerBi-project",
+      "demo_url": null,
+      "auto": {
+        "stars": 1,
+        "forks": 0,
+        "language": "Power BI",
+        "updated_at": "2026-01-29",
+        "demo_status": "n/a",
+        "last_checked": "2026-12-09T17:53:30Z"
+      }
+    },
+    {
+      "id": "food-waste",
+      "repo": "Smart_Food_Waste_Reduction_-_Meal_Optimization_System",
+      "title": "Smart Food Waste Reduction & Meal Optimization",
+      "tagline": "RandomForest meal demand forecasting with automated periodic retraining",
+      "accent_primary": "#10B981",
+      "accent_secondary": "#4F8CFF",
+      "problem": "Institutional mess halls over-prepare meals due to unpredictable daily student attendance.",
+      "solution": "Predicts daily meal headcount using RandomForestRegressor with APScheduler retraining, paired with student meal booking and kitchen prep dashboards.",
+      "architecture": "React 19 Frontend -> Nginx Proxy -> Django 6 DRF + RandomForestRegressor + APScheduler -> PostgreSQL (Docker Compose)",
+      "tech": [
+        "Scikit-learn",
+        "Django REST",
+        "React 19",
+        "PostgreSQL",
+        "Docker",
+        "Nginx"
+      ],
+      "metrics": "Automated APScheduler model retraining · Role-based Student / Kitchen / Admin portals",
+      "diagram": null,
+      "card_svg": "assets/card-foodwaste.svg",
+      "screenshot": null,
+      "repo_url": "https://github.com/PrakharPurwar12/Smart_Food_Waste_Reduction_-_Meal_Optimization_System",
+      "demo_url": null,
+      "auto": {
+        "stars": 1,
+        "forks": 0,
+        "language": "JavaScript",
+        "updated_at": "2026-09-05",
+        "demo_status": "n/a",
+        "last_checked": "2026-12-09T17:53:30Z"
+      }
+    },
+    {
+      "id": "pathvera",
+      "repo": "pep_project_pathvera",
+      "title": "PathVera — AI Career Path & Skill-Gap Recommender",
+      "tagline": "NLP sentence embeddings, semantic matching & Gemini AI career guidance",
+      "accent_primary": "#7C5CFC",
+      "accent_secondary": "#4F8CFF",
+      "problem": "Students struggle to map resume skills to target industry roles and identify concrete skill gaps.",
+      "solution": "Parses uploaded resumes, extracts skills, computes semantic similarity via embeddings, and provides contextual career Q&A via Gemini API.",
+      "architecture": "Web UI -> Django REST API -> Resume Parser + Embedding Matcher -> Career Dashboard & Gemini Chatbot",
+      "tech": [
+        "Python",
+        "NLP",
+        "Embeddings",
+        "Gemini API",
+        "Django REST"
+      ],
+      "metrics": "Semantic skill-gap matching + interactive career dashboard + AI chatbot",
+      "diagram": null,
+      "card_svg": "assets/card-pathvera.svg",
+      "screenshot": null,
+      "repo_url": "https://github.com/PrakharPurwar12/pep_project_pathvera",
+      "demo_url": null,
+      "auto": {
+        "stars": 1,
+        "forks": 0,
+        "language": "JavaScript",
+        "updated_at": "2026-07-17",
+        "demo_status": "n/a",
+        "last_checked": "2026-12-09T17:53:30Z"
+      }
+    }
+  ]
+}

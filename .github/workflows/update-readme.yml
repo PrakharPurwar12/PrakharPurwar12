@@ -1,16 +1,20 @@
-name: Update README
+name: Update Portfolio Data & README
 
 on:
   schedule:
-    - cron: "0 */6 * * *"   # runs every 6 hours
-  workflow_dispatch: {}      # lets you trigger it manually from the Actions tab
+    - cron: "0 */6 * * *"   # runs every 6 hours (GitHub stats, projects, deployments)
+  workflow_dispatch: {}      # allows manual execution from the Actions tab
   push:
     branches: [ "main" ]
+    paths:
+      - "data/**"
+      - "scripts/**"
+
+permissions:
+  contents: write
 
 jobs:
-  update-readme:
-    permissions:
-      contents: write
+  update-portfolio:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -24,17 +28,33 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Update "Pinned Repositories" section
+      - name: Fetch GitHub profile & repository telemetry
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GITHUB_REPOSITORY: ${{ github.repository }}
-        run: python scripts/update_pinned_repos.py
+        run: python scripts/fetch_github.py
 
-      - name: Commit and push changes
+      - name: Fetch LeetCode statistics (with fallback)
+        run: python scripts/fetch_leetcode.py
+
+      - name: Update project metadata & deployment health
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/update_projects.py
+
+      - name: Generate dynamic SVG assets
+        run: python scripts/generate_svgs.py
+
+      - name: Render README.md from source-of-truth data
+        run: python scripts/update_readme.py
+
+      - name: Validate generated assets, JSON & security
+        run: python scripts/validate_assets.py
+
+      - name: Commit and push updated portfolio
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add README.md assets/banner.svg
-          git diff --staged --quiet || git commit -m "chore: auto-update README (pinned repos + banner)"
+          git add data/ assets/ README.md
+          git diff --staged --quiet || git commit -m "chore: auto-update portfolio telemetry, SVGs & README"
           git pull --rebase origin main
           git push

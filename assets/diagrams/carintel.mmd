@@ -1,0 +1,6 @@
+flowchart LR
+    Raw[("Raw CSV\n8,148 rows")] -->|"PySpark ETL\nDedup + Median Impute"| Parquet[("Columnar Parquet\n6,946 clean records")]
+    Parquet --> SQL["Spark SQL\n6 Market Views"]
+    Parquet --> GraphX["Scala GraphX\n6,985 Vertices / PageRank"]
+    Parquet --> MLlib["Spark MLlib\nRandomForest (0.90 Test R²)"]
+    SQL & GraphX & MLlib --> Dash["4-Page Streamlit\nDashboard"]

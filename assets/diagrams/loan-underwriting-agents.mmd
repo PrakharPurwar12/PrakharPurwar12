@@ -1,0 +1,9 @@
+flowchart LR
+    Input["Raw Loan Application"] --> Mgr{{"Underwriting Manager\n(Semantic Kernel)"}}
+    Mgr --> Doc["Document Agent\n(Regex / Optional Groq)"]
+    Mgr --> EMI["EMI Agent"]
+    Mgr --> Aff["Affordability Agent\n(40% Cap)"]
+    Mgr --> Cred["Credit-History Agent\n(prior_records.json)"]
+    Mgr --> CO["Counter-Offer Agent"]
+    Doc & EMI & Aff & Cred & CO <--> State[("Pydantic ApplicantRecord\n+ SHA-256 Run Log")]
+    Mgr --> Out["SANCTION / DECLINE / REFER\n+ Justification"]

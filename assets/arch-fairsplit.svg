@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 984 140" width="100%" height="100%" role="img" aria-label="FairSplit Architecture">
+  <rect width="984" height="140" rx="12" fill="#0B1220" stroke="#1F2937" stroke-width="1.5" />
+  <text x="26" y="30" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11.5" font-weight="700" fill="#4F8CFF">FAIRSPLIT — VERIFIED ARCHITECTURE</text>
+  
+  <rect x="26" y="50" width="164" height="68" rx="10" fill="#1F2937" stroke="#4F8CFF" stroke-opacity="0.65" stroke-width="1.5" />
+  <text x="108" y="79" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">React 19 + Vite</text>
+  <text x="108" y="100" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10.5" fill="#94A3B8">Nginx SPA :80</text><line x1="194" y1="84" x2="214" y2="84" stroke="#4F8CFF" stroke-width="2" /><polygon points="214,84 208,79 208,89" fill="#4F8CFF" />
+  <rect x="218" y="50" width="164" height="68" rx="10" fill="#1F2937" stroke="#4F8CFF" stroke-opacity="0.65" stroke-width="1.5" />
+  <text x="300" y="79" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Django 6 / DRF</text>
+  <text x="300" y="100" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10.5" fill="#94A3B8">JWT + REST API</text><line x1="386" y1="84" x2="406" y2="84" stroke="#4F8CFF" stroke-width="2" /><polygon points="406,84 400,79 400,89" fill="#4F8CFF" />
+  <rect x="410" y="50" width="164" height="68" rx="10" fill="#1F2937" stroke="#4F8CFF" stroke-opacity="0.65" stroke-width="1.5" />
+  <text x="492" y="79" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">PostgreSQL 16</text>
+  <text x="492" y="100" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10.5" fill="#94A3B8">Relational Store</text><line x1="578" y1="84" x2="598" y2="84" stroke="#4F8CFF" stroke-width="2" /><polygon points="598,84 592,79 592,89" fill="#4F8CFF" />
+  <rect x="602" y="50" width="164" height="68" rx="10" fill="#1F2937" stroke="#4F8CFF" stroke-opacity="0.65" stroke-width="1.5" />
+  <text x="684" y="79" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">ML &amp; Heuristic</text>
+  <text x="684" y="100" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10.5" fill="#94A3B8">RandomForest Risk</text><line x1="770" y1="84" x2="790" y2="84" stroke="#4F8CFF" stroke-width="2" /><polygon points="790,84 784,79 784,89" fill="#4F8CFF" />
+  <rect x="794" y="50" width="164" height="68" rx="10" fill="#1F2937" stroke="#4F8CFF" stroke-opacity="0.65" stroke-width="1.5" />
+  <text x="876" y="79" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">AWS + Nagios</text>
+  <text x="876" y="100" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10.5" fill="#94A3B8">Terraform · Ansible</text>
+</svg>

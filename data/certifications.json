@@ -1,0 +1,34 @@
+{
+  "certifications": [
+    {
+      "title": "AI Database Certified Foundations Associate",
+      "issuer": "Oracle",
+      "date": "Jul 2026",
+      "thumbnail": null
+    },
+    {
+      "title": "Programming for Data Science",
+      "issuer": "Coursera",
+      "date": "Dec 2025",
+      "thumbnail": null
+    },
+    {
+      "title": "Data Analytics Job Simulation",
+      "issuer": "Deloitte",
+      "date": "Verified",
+      "thumbnail": "https://raw.githubusercontent.com/PrakharPurwar12/My-Website/main/assets/images/deloitte-certificate.png"
+    },
+    {
+      "title": "Cloud Computing",
+      "issuer": "NPTEL",
+      "date": "Apr 2025",
+      "thumbnail": null
+    },
+    {
+      "title": "Responsive Web Design",
+      "issuer": "FreeCodeCamp",
+      "date": "Nov 2023",
+      "thumbnail": "https://raw.githubusercontent.com/PrakharPurwar12/My-Website/main/assets/images/FreeCodeCamp.png"
+    }
+  ]
+}

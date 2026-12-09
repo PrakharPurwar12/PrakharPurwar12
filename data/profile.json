@@ -1,0 +1,82 @@
+{
+  "manual": {
+    "name": "Prakhar Purwar",
+    "username": "PrakharPurwar12",
+    "headline": "Data Science · Machine Learning · Software Engineering",
+    "tagline": "Building intelligent, scalable and data-driven systems.",
+    "education": "B.Tech in Computer Science and Engineering, Lovely Professional University (LPU)",
+    "stage": "Final-year placement candidate",
+    "location": "India",
+    "email": "purwarprakhar00@gmail.com",
+    "links": {
+      "github": "https://github.com/PrakharPurwar12",
+      "linkedin": "https://www.linkedin.com/in/prakharpurwar/",
+      "portfolio": "https://prakharpurwar12.github.io/My-Website/",
+      "resume": "https://drive.google.com/file/d/13U5DjmTdKeXYO692snkqfoHPQh2G2B_2/view?usp=sharing",
+      "leetcode": "https://leetcode.com/u/eZci8M0apV/",
+      "code360": "https://www.naukri.com/code360/profile/41cdd315-1bab-44cc-b4ea-1193ceececbd"
+    },
+    "about": {
+      "summary": "I am a final-year B.Tech Computer Science and Engineering student at Lovely Professional University (LPU) focused on Data Science, Machine Learning, Artificial Intelligence, and Data Analytics. I build end-to-end analytical and ML systems — from data hygiene, feature engineering, and statistical modeling to backend APIs and containerized deployments.",
+      "highlights": [
+        "Predictive modeling, exploratory data analysis (EDA), business intelligence, and multi-agent AI workflows",
+        "Shipping ML models behind Django REST APIs, Streamlit dashboards, Apache Spark pipelines, and Dockerized services",
+        "Final-year placement candidate open to Data Science, Machine Learning Engineering, and Data Analytics roles"
+      ]
+    },
+    "coding_platforms_manual": {
+      "code360_solved": "175+",
+      "geeksforgeeks_solved": "75+"
+    },
+    "learning_journey": [
+      {
+        "stage": "Python & DSA",
+        "detail": "Core problem solving & algorithms"
+      },
+      {
+        "stage": "Machine Learning",
+        "detail": "Scikit-learn, Random Forest, XGBoost"
+      },
+      {
+        "stage": "Data Analytics",
+        "detail": "Pandas, Power BI, DAX, EDA"
+      },
+      {
+        "stage": "Distributed Systems",
+        "detail": "Apache Spark, MLlib, GraphX"
+      },
+      {
+        "stage": "AI Agents",
+        "detail": "Semantic Kernel & deterministic rules"
+      },
+      {
+        "stage": "Cloud & DevOps",
+        "detail": "Docker, AWS, Terraform, Ansible"
+      }
+    ]
+  },
+  "auto": {
+    "github": {
+      "public_repos": 30,
+      "followers": 0,
+      "total_stars": 39,
+      "total_forks": 2,
+      "recent_repos": [],
+      "status": "stale",
+      "last_updated": "2026-12-09T17:45:00Z"
+    },
+    "leetcode": {
+      "username": "eZci8M0apV",
+      "total_solved": 422,
+      "easy_solved": 139,
+      "medium_solved": 202,
+      "hard_solved": 81,
+      "contest_rating": 1884,
+      "global_ranking": 45685,
+      "top_percentage": 5.24,
+      "badge": "Knight",
+      "status": "ok",
+      "last_updated": "2026-12-09T17:53:30Z"
+    }
+  }
+}

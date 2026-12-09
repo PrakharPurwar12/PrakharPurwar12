@@ -1,0 +1,11 @@
+flowchart LR
+    UI["React 19 + Vite SPA\n(Nginx :80)"] -->|"/api/ REST + JWT"| API["Django 6 / DRF 3.15\n(Gunicorn :8000)"]
+    API --> DB[("PostgreSQL 16")]
+    API --> Alloc["Heuristic Workload\nAllocation Engine"]
+    API --> ML["Scikit-learn\nRandomForest Risk Model"]
+    subgraph AWS["AWS VPC (Terraform + Puppet 8)"]
+        AppNode["App Node\n(Docker Compose + NRPE)"]
+        OpsNode["Ops Node\n(Nagios Core 4 + Ansible 2.16)"]
+        OpsNode -->|"NRPE Health Checks"| AppNode
+        OpsNode -->|"HARD CRITICAL -> Remediation"| AppNode
+    end

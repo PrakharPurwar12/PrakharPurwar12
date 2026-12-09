@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 152" width="100%" height="100%" role="img" aria-label="FairSplit — Workload Balancing &amp; Risk Intelligence Platfo…">
+  <defs>
+    <linearGradient id="cardGrad-fairsplit" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4F8CFF" />
+      <stop offset="100%" stop-color="#7C5CFC" />
+    </linearGradient>
+  </defs>
+  <rect width="880" height="152" rx="12" fill="#0B1220" stroke="#1F2937" stroke-width="1.5" />
+  <rect x="0" y="0" width="6" height="152" rx="3" fill="url(#cardGrad-fairsplit)" />
+
+  <text x="28" y="42" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#F8FAFC">FairSplit — Workload Balancing &amp; Risk Intelligence Platfo…</text>
+  <text x="28" y="72" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">Heuristic task allocation, ML delivery risk prediction &amp; AWS monitoring</text>
+
+  <text x="852" y="40" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12" font-weight="700" fill="#4F8CFF">★ 2 · ⑂ 0 · JavaScript</text>
+  <text x="852" y="64" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11" fill="#64748B">LIVE DEMO</text>
+
+  <rect x="28" y="108" width="70" height="24" rx="12" fill="#1F2937" stroke="#4F8CFF" stroke-opacity="0.45" /><text x="63" y="124" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11" fill="#E2E8F0">Python</text><rect x="108" y="108" width="118" height="24" rx="12" fill="#1F2937" stroke="#4F8CFF" stroke-opacity="0.45" /><text x="167" y="124" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11" fill="#E2E8F0">Scikit-learn</text><rect x="236" y="108" width="110" height="24" rx="12" fill="#1F2937" stroke="#4F8CFF" stroke-opacity="0.45" /><text x="291" y="124" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11" fill="#E2E8F0">Django REST</text><rect x="356" y="108" width="102" height="24" rx="12" fill="#1F2937" stroke="#4F8CFF" stroke-opacity="0.45" /><text x="407" y="124" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11" fill="#E2E8F0">PostgreSQL</text>
+</svg>
