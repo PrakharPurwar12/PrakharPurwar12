@@ -186,12 +186,12 @@ class PrakharPurwar:
 <!--START_SECTION:pinned-repos-->
 | Repository | ⭐ Stars | 🍴 Forks | Language | Last Updated |
 |---|---|---|---|---|
-| [FairSplit](https://github.com/PrakharPurwar12/FairSplit) | 2 | 0 | JavaScript | 2026-11-30 |
-| [Car-Price-Prediction-Model](https://github.com/PrakharPurwar12/Car-Price-Prediction-Model) | 2 | 0 | Jupyter Notebook | 2026-11-17 |
+| [FairSplit](https://github.com/PrakharPurwar12/FairSplit) | 2 | 0 | JavaScript | 2026-11-11 |
+| [Car-Price-Prediction-Model](https://github.com/PrakharPurwar12/Car-Price-Prediction-Model) | 2 | 0 | Jupyter Notebook | 2026-07-23 |
 | [loan-underwriting-agents](https://github.com/PrakharPurwar12/loan-underwriting-agents) | 0 | 0 | Python | 2026-11-13 |
 | [Smart_Food_Waste_Reduction_-_Meal_Optimization_System](https://github.com/PrakharPurwar12/Smart_Food_Waste_Reduction_-_Meal_Optimization_System) | 1 | 0 | JavaScript | 2026-09-05 |
-| [powerBi-project](https://github.com/PrakharPurwar12/powerBi-project) | 1 | 0 | Power BI | 2026-01-29 |
-| [pep_project_pathvera](https://github.com/PrakharPurwar12/pep_project_pathvera) | 1 | 0 | JavaScript | 2026-07-17 |
+| [powerBi-project](https://github.com/PrakharPurwar12/powerBi-project) | 1 | 0 | — | 2026-07-23 |
+| [pep_project_pathvera](https://github.com/PrakharPurwar12/pep_project_pathvera) | 1 | 0 | JavaScript | 2026-07-23 |
 <!--END_SECTION:pinned-repos-->
 
 </details>
