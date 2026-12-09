@@ -1,68 +1,63 @@
 <div align="center">
 
-<!-- 3D-style layered header banner -->
+<!-- Header Banner -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:00D4FF,100:7C3AED&height=230&section=header&text=PRAKHAR%20PURWAR&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Data%20Science%20%C2%B7%20ML%20%C2%B7%20Analytics%20Engineer&descAlignY=62&descSize=18" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=venom&color=0:00D4FF,50:6EE7F9,100:A78BFA&height=230&section=header&text=PRAKHAR%20PURWAR&fontSize=48&fontColor=0d1117&animation=fadeIn&fontAlignY=40&desc=Data%20Science%20%C2%B7%20ML%20%C2%B7%20Analytics%20Engineer&descAlignY=62&descSize=18" />
-  <img alt="Header banner" src="https://capsule-render.vercel.app/api?type=venom&color=gradient&height=230&section=header&text=PRAKHAR%20PURWAR&fontSize=48&animation=fadeIn" />
+  <source media="(prefers-color-scheme: dark)" srcset="[https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00D4FF,100:7C3AED&height=210&section=header&text=Prakhar%20Purwar&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Analytics%20Engineering&descAlignY=60&descSize=17](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00D4FF,100:7C3AED&height=210&section=header&text=Prakhar%20Purwar&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Analytics%20Engineering&descAlignY=60&descSize=17)" />
+  <source media="(prefers-color-scheme: light)" srcset="[https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:6EE7F9,100:A78BFA&height=210&section=header&text=Prakhar%20Purwar&fontSize=46&fontColor=0d1117&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Analytics%20Engineering&descAlignY=60&descSize=17](https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:6EE7F9,100:A78BFA&height=210&section=header&text=Prakhar%20Purwar&fontSize=46&fontColor=0d1117&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Analytics%20Engineering&descAlignY=60&descSize=17)" />
+  <img alt="Prakhar Purwar Header" width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00D4FF,100:7C3AED&height=210&section=header&text=Prakhar%20Purwar&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Data%20Science%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Analytics%20Engineering&descAlignY=60&descSize=17](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00D4FF,100:7C3AED&height=210&section=header&text=Prakhar%20Purwar&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Data%20Science%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Analytics%20Engineering&descAlignY=60&descSize=17)" />
 </picture>
 
-<!-- Gradient typing animation -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=26&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=80&lines=Turning+Raw+Data+into+Real+Decisions;Building+ML+Pipelines+that+Ship;EDA+%C2%B7+Statistical+Modeling+%C2%B7+MLOps)](https://git.io/typing-svg)
+<!-- Dynamic Subtitle -->
+<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
+  <img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=680&height=45&lines=Transforming+Raw+Data+into+Actionable+Decisions;Building+End-to-End+ML+Pipelines+That+Ship;EDA+%E2%80%A2+Statistical+Modeling+%E2%80%A2+Feature+Engineering](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=680&height=45&lines=Transforming+Raw+Data+into+Actionable+Decisions;Building+End-to-End+ML+Pipelines+That+Ship;EDA+%E2%80%A2+Statistical+Modeling+%E2%80%A2+Feature+Engineering)" alt="Typing SVG" />
+</a>
 
 <br/>
 
-<!-- Glossy 3D-style badges (drop-shadow gradient look) -->
-<a href="https://linkedin.com/in/prakharpurwar"><img height="42" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2" /></a>
-&nbsp;
-<a href="mailto:purwarprakhar00@gmail.com"><img height="42" src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-&nbsp;
-<a href="https://prakharpurwar12.github.io/My-Website/"><img height="42" src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-&nbsp;
-<a href="https://drive.google.com/file/d/1IvYlma3u9go10gB-wtnxw1Zx0LPLNBIp/view?usp=sharing"><img height="42" src="https://img.shields.io/badge/Resume-00C853?style=for-the-badge&logo=googledrive&logoColor=white" /></a>
-
-<br/><br/>
-
-<!-- Live glowing counters -->
-<img src="https://komarev.com/ghpvc/?username=PrakharPurwar12&label=Profile+Views&color=7C3AED&style=for-the-badge" />
-&nbsp;
-<img src="https://img.shields.io/github/followers/PrakharPurwar12?label=Followers&style=for-the-badge&color=00D4FF&logo=github&logoColor=white" />
-&nbsp;
-<img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&color=FF6B6B&label=Last%20Commit&query=%24%5B0%5D.commit.author.date&url=https%3A%2F%2Fapi.github.com%2Frepos%2FPrakharPurwar12%2FPrakharPurwar12%2Fcommits" alt="Last commit" />
+<!-- Primary Links & Live Metrics -->
+<a href="[https://www.linkedin.com/in/prakharpurwar/](https://www.linkedin.com/in/prakharpurwar/)"><img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)" alt="LinkedIn"/></a>
+<a href="[https://prakharpurwar12.github.io/My-Website/](https://prakharpurwar12.github.io/My-Website/)"><img src="[https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)" alt="Portfolio"/></a>
+<a href="[https://drive.google.com/file/d/13U5DjmTdKeXYO692snkqfoHPQh2G2B_2/view?usp=sharing](https://drive.google.com/file/d/13U5DjmTdKeXYO692snkqfoHPQh2G2B_2/view?usp=sharing)"><img src="[https://img.shields.io/badge/Resume-00C853?style=for-the-badge&logo=googledrive&logoColor=white](https://img.shields.io/badge/Resume-00C853?style=for-the-badge&logo=googledrive&logoColor=white)" alt="Resume"/></a>
+<a href="mailto:purwarprakhar00@gmail.com"><img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)" alt="Email"/></a>
+<img src="[https://komarev.com/ghpvc/?username=PrakharPurwar12&label=Views&color=1e293b&style=for-the-badge](https://komarev.com/ghpvc/?username=PrakharPurwar12&label=Views&color=1e293b&style=for-the-badge)" alt="Profile Views"/>
 
 </div>
 
-<br/>
+---
 
-## 🌌 About Me
+## 👨‍💻 About Me
 
 <table>
 <tr>
-<td width="60%" valign="top">
+<td width="62%" valign="top">
 
-> *"Data is not just numbers — it's the story waiting to be told."*
+> *"Data is not just numbers — it is the story waiting to be uncovered."*
 
-I'm a **Computer Science student** laser-focused on **Data Science, Analytics & Machine Learning**. I thrive at the intersection of statistics, programming, and business insight — crafting solutions that transform raw data into meaningful narratives.
+I am a **Computer Science undergraduate** focused on **Data Science, Statistical Analytics, and Machine Learning**. I bridge statistical rigor with clean software engineering to turn noisy, real-world datasets into reliable predictive systems and clear business decisions.
 
-```python
-class Prakhar:
-    role     = "Data Science & ML Enthusiast"
-    focus    = ["EDA", "ML Pipelines", "Statistical Modeling"]
-    learning = ["Feature Engineering", "Deep Learning", "NLP"]
-    ask_me   = ["Python", "Pandas", "Scikit-learn", "Visualization"]
-    goal     = "Data Analyst → ML Engineer"
-```
-
-- 🔭 Deepening expertise in **EDA, Statistical Modeling & ML Pipelines**
-- 🌱 Mastering advanced **Feature Engineering** and **Model Evaluation**
-- 🎯 Building projects that solve **real problems**, not tutorial reproductions
-- 📫 Reach me at **purwarprakhar00@gmail.com**
+- 🔭 **Currently Building:** End-to-end ML pipelines and reproducible EDA workflows
+- 🌱 **Deepening Expertise In:** Feature Engineering, Model Evaluation, Deep Learning & NLP
+- 🎯 **Engineering Philosophy:** Strong statistical foundations first, real-world problem solving over tutorial clones
+- 📫 **Open to Collaborations & Roles:** [purwarprakhar00@gmail.com](mailto:purwarprakhar00@gmail.com)
 
 </td>
-<td width="40%" align="center">
+<td width="38%" valign="top">
 
-<img width="320" src="https://raw.githubusercontent.com/Ileriayo/markdown-badges/master/svg/coding.svg" alt="illustration" onerror="this.style.display='none'"/>
-<img width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="3D-style coding animation"/>
+```python
+class PrakharPurwar:
+    def __init__(self):
+        self.role = "Data Science & ML Engineer"
+        self.trajectory = "Data Analyst -> ML Engineer"
+        self.core_stack = [
+            "Python", "SQL", "Pandas",
+            "NumPy", "Scikit-learn"
+        ]
+        self.focus_areas = [
+            "Exploratory Data Analysis",
+            "Statistical Modeling",
+            "Predictive Pipelines"
+        ]
+```
 
 </td>
 </tr>
@@ -70,32 +65,18 @@ class Prakhar:
 
 ---
 
-## ⚙️ Tech Stack
+## 🛠️ Tech Stack & Core Competencies
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,cpp,java,pandas,numpy,sklearn,mysql,git,github,jupyter,vscode,html,css&theme=dark&perline=7" />
+| Domain | Technologies & Tools |
+| :--- | :--- |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
+| **Data Science & ML** | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) |
+| **Visualization & BI** | ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=flat-square&logo=python&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-4C8CBF?style=flat-square&logo=python&logoColor=white) ![Excel](https://img.shields.io/badge/Excel_Dashboards-217346?style=flat-square&logo=microsoftexcel&logoColor=white) |
+| **Web & Developer Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
 
 </div>
-
-<div align="center">
-<sub>Glossy 3D-style icon set — auto-switches for dark/light GitHub themes.</sub>
-</div>
-
-<details>
-<summary><b>💡 How I use each tool</b></summary>
-<br/>
-
-| Tool | What I use it for |
-|---|---|
-| 🐍 Python | Core language for scripting, ML pipelines & automation |
-| 🐼 Pandas / NumPy | Data wrangling, cleaning & numerical computation |
-| 🤖 Scikit-learn | Model building, training & evaluation |
-| 📊 Matplotlib / Seaborn | Exploratory analysis & visual storytelling |
-| 🗄️ MySQL | Structured data storage & querying |
-| 📓 Jupyter | Rapid experimentation & notebook-driven EDA |
-
-</details>
 
 ---
 
@@ -106,47 +87,43 @@ class Prakhar:
 <td width="50%" valign="top">
 
 ### 🏦 Loan Approval Prediction
-End-to-end **ML pipeline** predicting loan approval outcomes with high accuracy.
-- ✅ Data preprocessing & missing value treatment
-- ✅ Feature selection & engineering
-- ✅ Model training, tuning & evaluation
+End-to-end classification pipeline predicting applicant creditworthiness.
+- Engineered domain features and handled class imbalance & missing values
+- Benchmarked and tuned ensemble classifiers for high precision-recall balance
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+`Python` `Scikit-learn` `Pandas` `EDA`
 
 </td>
 <td width="50%" valign="top">
 
-### 📊 Socio-Economic Data Analysis
-Deep-dive into **real-world survey datasets** to uncover socio-economic trends.
-- ✅ In-depth EDA on structured survey data
-- ✅ Visual storytelling with Seaborn & Matplotlib
-- ✅ Trend identification & insight extraction
+### 🚗 [Car Price Prediction Model](https://github.com/PrakharPurwar12/Car-Price-Prediction-Model)
+Regression modeling workflow estimating vehicle resale valuations.
+- Performed outlier treatment, categorical encoding, and multicollinearity checks
+- Evaluated feature importance to isolate primary depreciation drivers
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-4C8CBF?style=flat-square&logo=python&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+`Python` `Jupyter` `Regression` `NumPy`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 📁 Data Analysis Practice Repo
-Growing collection of **EDA notebooks** to sharpen real-world data skills.
-- ✅ Diverse datasets — structured, messy, real-world
-- ✅ Data cleaning, wrangling & pattern recognition
-- ✅ Iterative improvement through practice
+### 📊 Socio-Economic Survey Analysis
+Exploratory study uncovering demographic and economic patterns from raw survey data.
+- Cleaned multi-variable survey records and validated statistical hypotheses
+- Built clear visual narratives using Seaborn and Matplotlib
 
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=flat-square&logo=python&logoColor=white)
+`Python` `Seaborn` `Matplotlib` `Statistics`
 
 </td>
 <td width="50%" valign="top">
 
-### 🔮 Coming Soon
-Upcoming projects in cutting-edge areas.
-- 🔄 Time Series Analysis
-- 🔄 NLP & Text Analytics
-- 🔄 Interactive Dashboards
+### 💸 [FairSplit](https://github.com/PrakharPurwar12/FairSplit) & [Excel BI Dashboard](https://github.com/PrakharPurwar12/excel-dashboard-Project)
+Full-stack expense-splitting utility alongside interactive KPI reporting.
+- Built clean client-side expense settlement logic in JavaScript
+- Designed dynamic pivot-driven analytical dashboards for business metrics
 
-*Watch this space — each project is a new step forward.*
+`JavaScript` `HTML/CSS` `Excel` `Analytics`
 
 </td>
 </tr>
@@ -154,138 +131,70 @@ Upcoming projects in cutting-edge areas.
 
 ---
 
-## 📌 Pinned Repositories <sub>(auto-synced live)</sub>
+## 📌 Pinned Repositories
 
 <!--START_SECTION:pinned-repos-->
-| Repository | ⭐ Stars | 🍴 Forks | Language | Last Updated |
-|---|---|---|---|---|
+| Repository | ⭐ Stars | 🍴 Forks | Primary Stack | Last Updated |
+| :--- | :---: | :---: | :--- | :---: |
 | [python-github-repository](https://github.com/PrakharPurwar12/python-github-repository) | 11 | 2 | Jupyter Notebook | 2026-07-23 |
 | [FairSplit](https://github.com/PrakharPurwar12/FairSplit) | 2 | 0 | JavaScript | 2026-11-11 |
 | [Programming_Practice](https://github.com/PrakharPurwar12/Programming_Practice) | 2 | 0 | Jupyter Notebook | 2026-11-11 |
-| [excel-dashboard-Project](https://github.com/PrakharPurwar12/excel-dashboard-Project) | 2 | 0 | — | 2026-07-23 |
-| [CHAT-BOT](https://github.com/PrakharPurwar12/CHAT-BOT) | 2 | 0 | HTML | 2026-07-23 |
+| [excel-dashboard-Project](https://github.com/PrakharPurwar12/excel-dashboard-Project) | 2 | 0 | Excel / BI | 2026-07-23 |
+| [CHAT-BOT](https://github.com/PrakharPurwar12/CHAT-BOT) | 2 | 0 | HTML / Web | 2026-07-23 |
 | [Car-Price-Prediction-Model](https://github.com/PrakharPurwar12/Car-Price-Prediction-Model) | 2 | 0 | Jupyter Notebook | 2026-07-23 |
 <!--END_SECTION:pinned-repos-->
 
 ---
 
-## 🕒 Recent GitHub Activity <sub>(auto-updated every 6 hours)</sub>
-
-<!--START_SECTION:activity-->
-<!-- Auto-generated by .github/workflows/update-readme.yml — do not edit by hand -->
-Run the "Update README" GitHub Action once to populate this section.
-<!--END_SECTION:activity-->
-
----
-
-## 📈 GitHub Analytics
+## 📈 GitHub Metrics & Activity
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=PrakharPurwar12&show_icons=true&count_private=true&hide_border=true&theme=radical&cache_seconds=1800" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=PrakharPurwar12&show_icons=true&count_private=true&hide_border=true&theme=graywhite&cache_seconds=1800" />
-  <img height="195em" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=PrakharPurwar12&show_icons=true&count_private=true&hide_border=true&cache_seconds=1800" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=PrakharPurwar12&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00D4FF&icon_color=7C3AED&text_color=c9d1d9&cache_seconds=1800" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=PrakharPurwar12&show_icons=true&count_private=true&hide_border=true&bg_color=ffffff&title_color=0284c7&icon_color=7C3AED&text_color=1e293b&cache_seconds=1800" />
+  <img height="175" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=PrakharPurwar12&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00D4FF&icon_color=7C3AED&text_color=c9d1d9" />
 </picture>
 &nbsp;
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=PrakharPurwar12&layout=compact&langs_count=8&hide_border=true&theme=radical&cache_seconds=1800" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=PrakharPurwar12&layout=compact&langs_count=8&hide_border=true&theme=graywhite&cache_seconds=1800" />
-  <img height="195em" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PrakharPurwar12&layout=compact&langs_count=8&hide_border=true&cache_seconds=1800" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=PrakharPurwar12&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117&title_color=00D4FF&text_color=c9d1d9&cache_seconds=1800" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=PrakharPurwar12&layout=compact&langs_count=6&hide_border=true&bg_color=ffffff&title_color=0284c7&text_color=1e293b&cache_seconds=1800" />
+  <img height="175" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PrakharPurwar12&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117&title_color=00D4FF&text_color=c9d1d9" />
 </picture>
 
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=PrakharPurwar12&theme=neon&hide_border=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=PrakharPurwar12&theme=default&hide_border=true&background=ffffff&ring=7C3AED&fire=FF6B6B" />
-  <img width="70%" alt="Streak Stats" src="https://streak-stats.demolab.com/?user=PrakharPurwar12&hide_border=true" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=PrakharPurwar12&hide_border=true&background=0d1117&ring=00D4FF&fire=7C3AED&currStreakLabel=00D4FF&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=PrakharPurwar12&hide_border=true&background=ffffff&ring=0284c7&fire=7C3AED&currStreakLabel=0284c7&sideLabels=1e293b&currStreakNum=0f172a&sideNums=0f172a&dates=64748b" />
+  <img width="62%" alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=PrakharPurwar12&hide_border=true&background=0d1117&ring=00D4FF&fire=7C3AED&currStreakLabel=00D4FF" />
 </picture>
 
-</div>
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=PrakharPurwar12&theme=react-dark&hide_border=true&area=true&line=00D4FF&point=FFFFFF" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=PrakharPurwar12&theme=minimal&hide_border=true&area=true" />
-  <img width="100%" alt="Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=PrakharPurwar12&hide_border=true&area=true" />
-</picture>
-
-</div>
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=PrakharPurwar12&theme=algolia&no-frame=true&row=1&column=7&margin-w=8" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy.vercel.app/?username=PrakharPurwar12&theme=flat&no-frame=true&row=1&column=7&margin-w=8" />
-  <img alt="Trophies" src="https://github-profile-trophy.vercel.app/?username=PrakharPurwar12&no-frame=true&row=1&column=7" />
-</picture>
-
-</div>
-
----
-
-## 🐍 Contribution Snake <sub>(dark/light aware, auto-refreshes daily)</sub>
+<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PrakharPurwar12/PrakharPurwar12/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PrakharPurwar12/PrakharPurwar12/output/github-contribution-grid-snake.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/PrakharPurwar12/PrakharPurwar12/output/github-contribution-grid-snake.svg" />
+  <img width="92%" alt="Contribution Snake" src="https://raw.githubusercontent.com/PrakharPurwar12/PrakharPurwar12/output/github-contribution-grid-snake-dark.svg" />
 </picture>
 
----
-
-## 📚 Current Learning Roadmap
-
-```text
-🟢 Data Cleaning & Preprocessing   ████████████████████░   90%
-🟢 Exploratory Data Analysis       ███████████████████░░   85%
-🟡 Statistical Thinking            ████████████████░░░░░   75%
-🟡 ML Model Building & Evaluation  ████████████░░░░░░░░░   55%
-🟠 Feature Engineering             ██████████░░░░░░░░░░░   45%
-🔴 Deep Learning (Upcoming)        ████░░░░░░░░░░░░░░░░░   15%
-⚫ NLP & Text Analytics            ██░░░░░░░░░░░░░░░░░░░   10%
-```
-
----
-
-## 🎯 Career Objective
-
-<div align="center">
-
-| 🧮 Statistical Intuition | 💬 Clear Communication | 🏗️ Real Projects |
-|:---:|:---:|:---:|
-| Build strong statistical foundations before reaching for complex algorithms | Deliver findings to both technical and non-technical audiences | Ship projects that solve real problems — not tutorial reproductions |
-
-</div>
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Prakhar_Purwar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prakharpurwar/)
-[![Gmail](https://img.shields.io/badge/Gmail-purwarprakhar00@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:purwarprakhar00@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Now-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://prakharpurwar12.github.io/My-Website/)
-[![Resume](https://img.shields.io/badge/Resume-View_CV-00C853?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/13U5DjmTdKeXYO692snkqfoHPQh2G2B_2/view?usp=sharing)
-[![GitHub](https://img.shields.io/badge/GitHub-PrakharPurwar12-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PrakharPurwar12)
-
 </div>
 
 ---
 
 <div align="center">
+
+**Let's connect and build data-driven solutions together.**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/prakharpurwar/](https://www.linkedin.com/in/prakharpurwar/))
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PrakharPurwar12)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://prakharpurwar12.github.io/My-Website/)
+[![Gmail](https://img.shields.io/badge/Email-Message_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:purwarprakhar00@gmail.com)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:00D4FF,100:7C3AED&height=110&section=footer" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=venom&color=0:00D4FF,50:6EE7F9,100:A78BFA&height=110&section=footer" />
-  <img alt="Footer banner" width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=gradient&height=110&section=footer" />
+  <source media="(prefers-color-scheme: dark)" srcset="[https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00D4FF,100:7C3AED&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00D4FF,100:7C3AED&height=100&section=footer)" />
+  <source media="(prefers-color-scheme: light)" srcset="[https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:6EE7F9,100:A78BFA&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:6EE7F9,100:A78BFA&height=100&section=footer)" />
+  <img alt="Footer Banner" width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00D4FF,100:7C3AED&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00D4FF,100:7C3AED&height=100&section=footer)" />
 </picture>
-
-*"Every expert was once a beginner. Every pro was once an amateur. Every icon was once an unknown."*
-
-**⭐ If you find my work valuable, consider starring a repo — it truly means the world! ⭐**
 
 </div>
