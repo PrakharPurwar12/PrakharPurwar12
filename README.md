@@ -1,21 +1,35 @@
 <div align="center">
 
-<!-- Header Banner -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:00D4FF,100:7C3AED&height=210&section=header&text=PRAKHAR%20PURWAR&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Data%20Science%20%C2%B7%20ML%20%C2%B7%20Analytics%20Engineer&descAlignY=62&descSize=17" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=venom&color=0:00D4FF,50:6EE7F9,100:A78BFA&height=210&section=header&text=PRAKHAR%20PURWAR&fontSize=46&fontColor=0d1117&animation=fadeIn&fontAlignY=40&desc=Data%20Science%20%C2%B7%20ML%20%C2%B7%20Analytics%20Engineer&descAlignY=62&descSize=17" />
-  <img alt="Header Banner" src="https://capsule-render.vercel.app/api?type=venom&color=gradient&height=210&section=header&text=PRAKHAR%20PURWAR&fontSize=46&animation=fadeIn" />
-</picture>
+<!-- Top Waving Hero Banner -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:7c3aed&height=210&section=header&text=Prakhar%20Purwar&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Analytics%20Engineering&descAlignY=60&descSize=17" alt="Prakhar Purwar Header" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=720&height=50&lines=Turning+Raw+Data+into+Real+Decisions;Building+End-to-End+ML+Pipelines+That+Ship;EDA+%C2%B7+Statistical+Modeling+%C2%B7+Feature+Engineering)](https://git.io/typing-svg)
+<!-- Animated Typing Terminal Subtitle -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=00D4FF&center=true&vCenter=true&width=720&height=45&lines=%3E_Turning+Raw+Data+into+Actionable+Decisions;%3E_Building+End-to-End+ML+Pipelines+That+Ship;%3E_EDA+%E2%80%A2+Statistical+Modeling+%E2%80%A2+Feature+Engineering" alt="Typing Animation" />
+</a>
 
 <br/>
 
+<!-- Primary Action Links -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prakharpurwar/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://prakharpurwar12.github.io/My-Website/)
 [![Resume](https://img.shields.io/badge/Resume-00C853?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/13U5DjmTdKeXYO692snkqfoHPQh2G2B_2/view?usp=sharing)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:purwarprakhar00@gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=PrakharPurwar12&label=Profile+Views&color=7C3AED&style=for-the-badge)
+
+<!-- Live GitHub Counters -->
+![Profile Views](https://komarev.com/ghpvc/?username=PrakharPurwar12&label=Profile+Views&color=0284c7&style=flat-square)
+![Followers](https://img.shields.io/github/followers/PrakharPurwar12?label=Followers&style=flat-square&color=7c3aed&logo=github)
+![Stars](https://img.shields.io/github/stars/PrakharPurwar12?label=Total+Stars&style=flat-square&color=00C853&logo=github)
+
+<br/>
+
+<!-- Interactive Quick-Jump Navigation -->
+**[👨‍💻 About Me](#-about-me)** &nbsp;•&nbsp;
+**[🛠️ Tech Stack](#%EF%B8%8F-tech-stack--core-competencies)** &nbsp;•&nbsp;
+**[🚀 Featured Projects](#-featured-projects)** &nbsp;•&nbsp;
+**[📌 Pinned Repos](#-pinned-repositories)** &nbsp;•&nbsp;
+**[📈 Analytics](#-github-metrics--activity)** &nbsp;•&nbsp;
+**[🤝 Connect](#-lets-build-together)**
 
 </div>
 
@@ -69,6 +83,20 @@ class PrakharPurwar:
 | **Data Science & ML** | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) |
 | **Visualization & BI** | ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=flat-square&logo=python&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-4C8CBF?style=flat-square&logo=python&logoColor=white) ![Excel](https://img.shields.io/badge/Excel_Dashboards-217346?style=flat-square&logo=microsoftexcel&logoColor=white) |
 | **Web & Developer Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+
+<details>
+<summary><b>💡 Click to expand: How I apply each tool in my workflow</b></summary>
+<br/>
+
+| Tool | Practical Application |
+| :--- | :--- |
+| **Python & Scikit-learn** | End-to-end preprocessing pipelines, cross-validation, hyperparameter tuning, and model evaluation |
+| **Pandas & NumPy** | High-speed vectorized data wrangling, missing-value imputation, and feature engineering |
+| **MySQL** | Relational schema design, complex joins, window functions, and analytical querying |
+| **Matplotlib, Seaborn & Excel** | Distribution diagnostics, correlation heatmaps, and executive-ready KPI dashboards |
+| **Jupyter & Git** | Reproducible experiment tracking and clean version-controlled repositories |
+
+</details>
 
 ---
 
@@ -172,21 +200,42 @@ Full-stack expense-splitting utility alongside interactive KPI reporting.
 
 </div>
 
+<details>
+<summary><b>📚 Click to expand: Current Learning Roadmap & Skill Progression</b></summary>
+<br/>
+
+```text
+🟢 Data Cleaning & Preprocessing   ████████████████████░   90%
+🟢 Exploratory Data Analysis       ███████████████████░░   85%
+🟡 Statistical Thinking            ████████████████░░░░░   75%
+🟡 ML Model Building & Evaluation  ████████████░░░░░░░░░   60%
+🟠 Feature Engineering & MLOps     ██████████░░░░░░░░░░░   50%
+🔵 Deep Learning & NLP             ██████░░░░░░░░░░░░░░░   30%
+```
+
+</details>
+
 ---
+
+## 🤝 Let's Build Together
 
 <div align="center">
 
-**Let's connect and build data-driven solutions together.**
+<!-- Dynamic Programming Quote Widget -->
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Daily Dev Quote" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prakharpurwar/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PrakharPurwar12)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://prakharpurwar12.github.io/My-Website/)
-[![Gmail](https://img.shields.io/badge/Email-Message_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:purwarprakhar00@gmail.com)
+<br/><br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:00D4FF,100:7C3AED&height=100&section=footer" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=venom&color=0:00D4FF,50:6EE7F9,100:A78BFA&height=100&section=footer" />
-  <img alt="Footer Banner" width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=gradient&height=100&section=footer" />
-</picture>
+**Interested in collaborating on Data Science, ML, or Analytics projects?**
+
+[![Follow on GitHub](https://img.shields.io/badge/Follow_@PrakharPurwar12-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PrakharPurwar12)
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prakharpurwar/)
+[![Explore Portfolio](https://img.shields.io/badge/Explore_Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://prakharpurwar12.github.io/My-Website/)
+[![Send an Email](https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:purwarprakhar00@gmail.com)
+
+<br/>
+
+<!-- Matching Bottom Waving Footer -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:7c3aed&height=110&section=footer&text=Thanks%20for%20visiting!%20%E2%AD%90%20Star%20a%20repo%20if%20you%20found%20it%20helpful&fontSize=16&fontColor=ffffff&fontAlignY=65" alt="Footer Banner" />
 
 </div>
