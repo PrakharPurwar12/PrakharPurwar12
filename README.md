@@ -1,229 +1,288 @@
 <div align="center">
 
-<!-- Top Waving Hero Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:7c3aed&height=210&section=header&text=Prakhar%20Purwar&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Analytics%20Engineering&descAlignY=60&descSize=17" alt="Prakhar Purwar Header" />
+<img width="100%" src="./assets/banner.svg" alt="Prakhar Purwar — Data Science, Machine Learning, AI & Analytics" />
 
-<!-- Animated Typing Terminal Subtitle -->
+<br />
+
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=00D4FF&center=true&vCenter=true&width=720&height=45&lines=%3E_Turning+Raw+Data+into+Actionable+Decisions;%3E_Building+End-to-End+ML+Pipelines+That+Ship;%3E_EDA+%E2%80%A2+Statistical+Modeling+%E2%80%A2+Feature+Engineering" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=4F8CFF&center=true&vCenter=true&width=780&height=46&lines=Data+Science+%26+Machine+Learning+Undergraduate+(B.Tech+CSE);Building+Predictive+Models%2C+AI+Agents+%26+Analytics+Systems;Turning+Complex+Data+into+Measurable+Engineering+Decisions" alt="Prakhar Purwar — Data Science and Machine Learning focus" />
 </a>
 
-<br/>
+<br />
 
-<!-- Primary Action Links -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prakharpurwar/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://prakharpurwar12.github.io/My-Website/)
-[![Resume](https://img.shields.io/badge/Resume-00C853?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/13U5DjmTdKeXYO692snkqfoHPQh2G2B_2/view?usp=sharing)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:purwarprakhar00@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-4F8CFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://prakharpurwar12.github.io/My-Website/)
+[![Resume](https://img.shields.io/badge/Resume-7C5CFC?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/13U5DjmTdKeXYO692snkqfoHPQh2G2B_2/view?usp=sharing)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/eZci8M0apV/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:purwarprakhar00@gmail.com)
 
-<!-- Live GitHub Counters (Powered by Shields.io CDN - 100% Uptime) -->
-![Profile Views](https://komarev.com/ghpvc/?username=PrakharPurwar12&label=Profile+Views&color=0284c7&style=flat-square)
-![Followers](https://img.shields.io/github/followers/PrakharPurwar12?label=Followers&style=flat-square&color=7c3aed&logo=github)
-![Stars](https://img.shields.io/github/stars/PrakharPurwar12?label=Total+Stars&style=flat-square&color=00C853&logo=github)
-![Public Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FPrakharPurwar12&query=%24.public_repos&label=Public+Repos&color=0ea5e9&style=flat-square&logo=github)
+<br />
 
-<br/>
+![Profile Views](https://komarev.com/ghpvc/?username=PrakharPurwar12&label=Profile%20Views&color=4F8CFF&style=flat-square)
+![Followers](https://img.shields.io/github/followers/PrakharPurwar12?label=Followers&style=flat-square&color=7C5CFC&logo=github)
+![Public Repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FPrakharPurwar12&query=%24.public_repos&label=Public%20Repos&style=flat-square&color=1F2937&logo=github)
 
-<!-- Interactive Quick-Jump Navigation -->
-**[👨‍💻 About Me](#-about-me)** &nbsp;•&nbsp;
-**[🛠️ Tech Stack](#%EF%B8%8F-tech-stack--core-competencies)** &nbsp;•&nbsp;
-**[🚀 Featured Projects](#-featured-projects)** &nbsp;•&nbsp;
-**[📌 Pinned Repos](#-pinned-repositories)** &nbsp;•&nbsp;
-**[📈 Analytics](#-github-metrics--activity)** &nbsp;•&nbsp;
-**[🤝 Connect](#-lets-build-together)**
+<br />
+
+**[About](#about)** · **[Tech Stack](#tech-stack)** · **[Featured Projects](#featured-projects)** · **[Certifications & DSA](#certifications--dsa)** · **[GitHub Activity](#github-activity)** · **[Connect](#connect)**
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+<a id="about"></a>
+## About Me
 
 <table>
-<tr>
-<td width="60%" valign="top">
+  <tr>
+    <td width="58%" valign="top">
 
-> *"Data is not just numbers — it is the story waiting to be uncovered."*
+I am a final-year **B.Tech Computer Science and Engineering** student at **Lovely Professional University (LPU)** focused on **Data Science, Machine Learning, Artificial Intelligence, and Data Analytics**.
 
-I am a **Computer Science undergraduate** focused on **Data Science, Statistical Analytics, and Machine Learning**. I bridge statistical rigor with clean software engineering to turn noisy, real-world datasets into reliable predictive systems and clear business decisions.
+I build end-to-end analytical and ML systems — from data hygiene, feature engineering, and statistical modeling to backend APIs and containerized deployments.
 
-- 🔭 **Currently Building:** End-to-end ML pipelines and reproducible EDA workflows
-- 🌱 **Deepening Expertise In:** Feature Engineering, Model Evaluation, Deep Learning & NLP
-- 🎯 **Engineering Philosophy:** Strong statistical foundations first, real-world problem solving over tutorial clones
-- 📫 **Open to Collaborations & Roles:** [purwarprakhar00@gmail.com](mailto:purwarprakhar00@gmail.com)
+- **Core Focus:** Predictive modeling, exploratory data analysis (EDA), business intelligence, and multi-agent AI workflows
+- **Engineering Practice:** Shipping ML models behind Django REST APIs, Streamlit dashboards, Apache Spark pipelines, and Dockerized services
+- **Problem Solving:** 450+ DSA problems solved across LeetCode, Code360, and GeeksforGeeks
+- **Status:** Final-year placement candidate open to **Data Science, ML Engineering, and Data Analytics** roles
 
-</td>
-<td width="40%" valign="top">
+    </td>
+    <td width="42%" valign="top">
 
 ```python
 class PrakharPurwar:
-    def __init__(self):
-        self.role = "Data Science & ML Engineer"
-        self.trajectory = "Data Analyst -> ML Engineer"
-        self.core_stack = [
-            "Python", "SQL", "Pandas",
-            "NumPy", "Scikit-learn"
-        ]
-        self.focus_areas = [
-            "Exploratory Data Analysis",
-            "Statistical Modeling",
-            "Predictive Pipelines"
-        ]
+    education = "B.Tech CSE @ LPU (Final Year)"
+    primary_focus = [
+        "Data Science",
+        "Machine Learning",
+        "Artificial Intelligence",
+        "Data Analytics",
+    ]
+    engineering_stack = [
+        "Python", "SQL", "Spark",
+        "Django REST", "Docker", "Power BI",
+    ]
+
+    def approach(self) -> str:
+        return "Clean data, rigorous evaluation, practical deployment."
 ```
 
-</td>
-</tr>
+    </td>
+  </tr>
 </table>
 
 ---
 
-## 🛠️ Tech Stack & Core Competencies
+<a id="tech-stack"></a>
+## Technical Skills
 
-| Domain | Technologies & Tools |
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=py,sklearn,tensorflow,postgres,mysql,django,react,docker,aws,git,linux,vscode&theme=dark" alt="Core technical stack icons" />
+</div>
+
+<br />
+
+| Domain | Technologies & Capabilities |
 | :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
-| **Data Science & ML** | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) |
-| **Visualization & BI** | ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=flat-square&logo=python&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-4C8CBF?style=flat-square&logo=python&logoColor=white) ![Excel](https://img.shields.io/badge/Excel_Dashboards-217346?style=flat-square&logo=microsoftexcel&logoColor=white) |
-| **Web & Developer Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| **Data Science & ML** | Python, Pandas, NumPy, Scikit-learn, Random Forest, XGBoost, Feature Engineering, Predictive Modeling, Statistical Analysis |
+| **Big Data & AI Systems** | Apache Spark (PySpark, Spark MLlib, Scala GraphX), Microsoft Semantic Kernel, NLP & Sentence Embeddings, Gemini API |
+| **Data Analytics & BI** | Power BI (Power Query, DAX), Microsoft Excel, Tableau, Matplotlib, Seaborn, Exploratory Data Analysis (EDA) |
+| **Backend & Web** | Django, Django REST Framework, REST APIs, React, Tailwind CSS, HTML5, CSS3, JavaScript, Streamlit |
+| **Databases** | PostgreSQL, MySQL, SQLite |
+| **DevOps & Cloud** *(Foundational / Project)* | Docker, Git, GitHub Actions, Linux, Bash, Jenkins, Terraform, Ansible, Puppet, AWS |
+| **Core Languages** | Python, SQL, C++, Java, JavaScript |
+
+---
+
+<a id="featured-projects"></a>
+## Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/PrakharPurwar12/FairSplit">⚖️ FairSplit — Workload & Risk Intelligence Platform</a></h3>
+      <p>Full-stack project management platform combining heuristic team workload balancing, a <b>Scikit-learn Random Forest</b> delivery risk predictor, and automated self-healing AWS operations.</p>
+      <ul>
+        <li><b>ML & Analytics:</b> Velocity, deadline proximity, and load-based risk classification with smart reassignment suggestions.</li>
+        <li><b>Engineering & SRE:</b> React 19 + Django 6 DRF + PostgreSQL 16 + Terraform, Puppet 8, Ansible, and Nagios Core 4.</li>
+      </ul>
+      <p>
+        <a href="https://fair-split-5w3v.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-4F8CFF?style=flat-square&logo=vercel&logoColor=white" alt="FairSplit Live Demo" /></a>
+        <a href="https://github.com/PrakharPurwar12/FairSplit"><img src="https://img.shields.io/badge/Source_Code-1F2937?style=flat-square&logo=github&logoColor=white" alt="FairSplit Repository" /></a>
+      </p>
+      <p><code>Python</code> <code>Scikit-learn</code> <code>Django REST</code> <code>PostgreSQL</code> <code>React</code> <code>Docker</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/PrakharPurwar12/Car-Price-Prediction-Model">🚗 CarIntel — Distributed Vehicle Price Intelligence</a></h3>
+      <p>Distributed big-data analytics and resale valuation platform built on <b>Apache Spark 4.2.0</b>, evolving from a ~93% R² Scikit-learn Streamlit prototype into a Spark MLlib + GraphX system.</p>
+      <ul>
+        <li><b>ML Evaluation:</b> Spark MLlib <code>RandomForestRegressor</code> achieving <b>0.9000 Test R²</b> (0.9620 Train R², ₹147,816 RMSE) on 6,946 deduplicated records.</li>
+        <li><b>Graph & BI:</b> Scala GraphX bipartite PageRank network (6,985 vertices) + 4-page Streamlit dashboard + 12 Pytest tests.</li>
+      </ul>
+      <p>
+        <a href="https://github.com/PrakharPurwar12/Car-Price-Prediction-Model"><img src="https://img.shields.io/badge/Source_Code-1F2937?style=flat-square&logo=github&logoColor=white" alt="CarIntel Repository" /></a>
+      </p>
+      <p><code>PySpark</code> <code>Spark MLlib</code> <code>GraphX</code> <code>Random Forest</code> <code>Streamlit</code> <code>Pytest</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/PrakharPurwar12/loan-underwriting-agents">🏦 Loan Underwriting Agents — Multi-Agent AI</a></h3>
+      <p>Manager-worker multi-agent underwriting engine built with <b>Microsoft Semantic Kernel</b> and Pydantic shared state for auditable, policy-driven loan decisions.</p>
+      <ul>
+        <li><b>Architecture:</b> 5 specialist agents (Document, EMI, Affordability, Credit-History, Counter-Offer) orchestrated by an Underwriting Manager.</li>
+        <li><b>Reliability:</b> Deterministic financial rules, optional Groq LLM extraction with regex fallback, SHA-256 hash-chained run log, and 11 passing tests.</li>
+      </ul>
+      <p>
+        <a href="https://github.com/PrakharPurwar12/loan-underwriting-agents"><img src="https://img.shields.io/badge/Source_Code-1F2937?style=flat-square&logo=github&logoColor=white" alt="Loan Underwriting Agents Repository" /></a>
+      </p>
+      <p><code>Python</code> <code>Semantic Kernel</code> <code>Pydantic</code> <code>Multi-Agent AI</code> <code>Pytest</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/PrakharPurwar12/powerBi-project">📊 Retail Sales Performance Dashboard — Power BI</a></h3>
+      <p>Multi-year (2023–2025) business intelligence solution analyzing customer behavior, product Pareto dynamics, and regional revenue across 4 interactive dashboard views.</p>
+      <ul>
+        <li><b>Scale & KPIs:</b> Modeled <b>~293K transactions</b>, <b>~87K unique customers</b>, and <b>410.47M total revenue</b> using Power Query and DAX.</li>
+        <li><b>Insights:</b> Customer segment breakdown, drillthrough customer profiling, peak-month seasonality, and brand-by-country treemaps.</li>
+      </ul>
+      <p>
+        <a href="https://github.com/PrakharPurwar12/powerBi-project"><img src="https://img.shields.io/badge/Repository_%26_Report-1F2937?style=flat-square&logo=github&logoColor=white" alt="Power BI Project Repository" /></a>
+      </p>
+      <p><code>Power BI</code> <code>Power Query</code> <code>DAX</code> <code>Data Modeling</code> <code>Business Intelligence</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/PrakharPurwar12/Smart_Food_Waste_Reduction_-_Meal_Optimization_System">🥗 Smart Food Waste Reduction & Meal Optimization</a></h3>
+      <p>AI-driven institutional catering platform that forecasts daily meal demand to minimize hostel food waste while streamlining student meal bookings.</p>
+      <ul>
+        <li><b>ML Pipeline:</b> <code>RandomForestRegressor</code> trained on historical bookings with automated periodic retraining via APScheduler.</li>
+        <li><b>Deployment:</b> Django 6 DRF + React 19 + PostgreSQL + Nginx orchestrated with Docker Compose.</li>
+      </ul>
+      <p>
+        <a href="https://github.com/PrakharPurwar12/Smart_Food_Waste_Reduction_-_Meal_Optimization_System"><img src="https://img.shields.io/badge/Source_Code-1F2937?style=flat-square&logo=github&logoColor=white" alt="Smart Food Waste Reduction Repository" /></a>
+      </p>
+      <p><code>Scikit-learn</code> <code>Django REST</code> <code>React</code> <code>PostgreSQL</code> <code>Docker</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/PrakharPurwar12/pep_project_pathvera">🧭 PathVera — AI Career & Skill-Gap Recommender</a></h3>
+      <p>NLP-powered career recommendation platform that parses resumes, extracts technical skills, and matches candidates to industry roles via semantic similarity.</p>
+      <ul>
+        <li><b>ML & AI:</b> Sentence embeddings for semantic skill matching, skill-gap identification, and Gemini API contextual career chat.</li>
+        <li><b>Backend:</b> Modular Django REST Framework APIs with interactive career dashboard visualizations.</li>
+      </ul>
+      <p>
+        <a href="https://github.com/PrakharPurwar12/pep_project_pathvera"><img src="https://img.shields.io/badge/Source_Code-1F2937?style=flat-square&logo=github&logoColor=white" alt="PathVera Repository" /></a>
+      </p>
+      <p><code>Python</code> <code>NLP</code> <code>Embeddings</code> <code>Gemini API</code> <code>Django REST</code></p>
+    </td>
+  </tr>
+</table>
 
 <details>
-<summary><b>💡 Click to expand: How I apply each tool in my workflow</b></summary>
-<br/>
+  <summary><b>View Automated Top Repositories Table</b></summary>
+  <br />
 
-| Tool | Practical Application |
-| :--- | :--- |
-| **Python & Scikit-learn** | End-to-end preprocessing pipelines, cross-validation, hyperparameter tuning, and model evaluation |
-| **Pandas & NumPy** | High-speed vectorized data wrangling, missing-value imputation, and feature engineering |
-| **MySQL** | Relational schema design, complex joins, window functions, and analytical querying |
-| **Matplotlib, Seaborn & Excel** | Distribution diagnostics, correlation heatmaps, and executive-ready KPI dashboards |
-| **Jupyter & Git** | Reproducible experiment tracking and clean version-controlled repositories |
+<!--START_SECTION:pinned-repos-->
+| Repository | ⭐ Stars | 🍴 Forks | Language | Last Updated |
+|---|---|---|---|---|
+| [FairSplit](https://github.com/PrakharPurwar12/FairSplit) | 2 | 0 | JavaScript | 2026-11-30 |
+| [Car-Price-Prediction-Model](https://github.com/PrakharPurwar12/Car-Price-Prediction-Model) | 2 | 0 | Jupyter Notebook | 2026-11-17 |
+| [loan-underwriting-agents](https://github.com/PrakharPurwar12/loan-underwriting-agents) | 0 | 0 | Python | 2026-11-13 |
+| [Smart_Food_Waste_Reduction_-_Meal_Optimization_System](https://github.com/PrakharPurwar12/Smart_Food_Waste_Reduction_-_Meal_Optimization_System) | 1 | 0 | JavaScript | 2026-09-05 |
+| [powerBi-project](https://github.com/PrakharPurwar12/powerBi-project) | 1 | 0 | Power BI | 2026-01-29 |
+| [pep_project_pathvera](https://github.com/PrakharPurwar12/pep_project_pathvera) | 1 | 0 | JavaScript | 2026-07-17 |
+<!--END_SECTION:pinned-repos-->
 
 </details>
 
 ---
 
-## 🚀 Featured Projects
+<a id="certifications--dsa"></a>
+## Certifications & Problem Solving
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+<table>
+  <tr>
+    <td width="52%" valign="top">
 
-### 🏦 Loan Approval Prediction
-End-to-end classification pipeline predicting applicant creditworthiness.
-- Engineered domain features and handled class imbalance & missing values
-- Benchmarked and tuned ensemble classifiers for high precision-recall balance
+### Verified Credentials
+- **AI Database Certified Foundations Associate** — *Oracle* (Jul 2026)
+- **Programming for Data Science** — *Coursera* (Dec 2025)
+- **Data Analytics Job Simulation** — *Deloitte*
+- **Cloud Computing** — *NPTEL* (Apr 2025)
+- **Responsive Web Design** — *FreeCodeCamp* (Nov 2023)
 
-`Python` `Scikit-learn` `Pandas` `EDA`
+### Coding Platforms
+- **LeetCode:** 200+ Problems Solved ([Profile](https://leetcode.com/u/eZci8M0apV/))
+- **Code360:** 175+ Problems Solved ([Profile](https://www.naukri.com/code360/profile/41cdd315-1bab-44cc-b4ea-1193ceececbd))
+- **GeeksforGeeks:** 75+ Problems Solved
 
-</td>
-<td width="50%" valign="top">
-
-### 🚗 [Car Price Prediction Model](https://github.com/PrakharPurwar12/Car-Price-Prediction-Model)
-Regression modeling workflow estimating vehicle resale valuations.
-- Performed outlier treatment, categorical encoding, and multicollinearity checks
-- Evaluated feature importance to isolate primary depreciation drivers
-
-`Python` `Jupyter` `Regression` `NumPy`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📊 Socio-Economic Survey Analysis
-Exploratory study uncovering demographic and economic patterns from raw survey data.
-- Cleaned multi-variable survey records and validated statistical hypotheses
-- Built clear visual narratives using Seaborn and Matplotlib
-
-`Python` `Seaborn` `Matplotlib` `Statistics`
-
-</td>
-<td width="50%" valign="top">
-
-### 💸 [FairSplit](https://github.com/PrakharPurwar12/FairSplit) & [Excel BI Dashboard](https://github.com/PrakharPurwar12/excel-dashboard-Project)
-Full-stack expense-splitting utility alongside interactive KPI reporting.
-- Built clean client-side expense settlement logic in JavaScript
-- Designed dynamic pivot-driven analytical dashboards for business metrics
-
-`JavaScript` `HTML/CSS` `Excel` `Analytics`
-
-</td>
-</tr>
+    </td>
+    <td width="48%" align="center" valign="middle">
+      <a href="https://leetcode.com/u/eZci8M0apV/">
+        <img width="100%" src="https://leetcard.jacoblin.cool/eZci8M0apV?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="Prakhar Purwar's LeetCode statistics and submission heatmap" />
+      </a>
+    </td>
+  </tr>
 </table>
 
 ---
 
-## 📌 Pinned Repositories
-
-<!--START_SECTION:pinned-repos-->
-| Repository | ⭐ Stars | 🍴 Forks | Primary Stack | Last Updated |
-| :--- | :---: | :---: | :--- | :---: |
-| [python-github-repository](https://github.com/PrakharPurwar12/python-github-repository) | 11 | 2 | Jupyter Notebook | 2026-07-23 |
-| [FairSplit](https://github.com/PrakharPurwar12/FairSplit) | 2 | 0 | JavaScript | 2026-11-11 |
-| [Programming_Practice](https://github.com/PrakharPurwar12/Programming_Practice) | 2 | 0 | Jupyter Notebook | 2026-11-11 |
-| [excel-dashboard-Project](https://github.com/PrakharPurwar12/excel-dashboard-Project) | 2 | 0 | Excel / BI | 2026-07-23 |
-| [CHAT-BOT](https://github.com/PrakharPurwar12/CHAT-BOT) | 2 | 0 | HTML / Web | 2026-07-23 |
-| [Car-Price-Prediction-Model](https://github.com/PrakharPurwar12/Car-Price-Prediction-Model) | 2 | 0 | Jupyter Notebook | 2026-07-23 |
-<!--END_SECTION:pinned-repos-->
-
----
-
-## 📈 GitHub Metrics & Activity
+<a id="github-activity"></a>
+## GitHub Activity
 
 <div align="center">
 
-<!-- Contribution Streak Stats (Reliable Demolab Endpoint) -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=PrakharPurwar12&theme=neon&hide_border=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=PrakharPurwar12&theme=default&hide_border=true&background=ffffff&ring=7C3AED&fire=FF6B6B" />
-  <img width="68%" alt="Streak Stats" src="https://streak-stats.demolab.com/?user=PrakharPurwar12&theme=neon&hide_border=true" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=PrakharPurwar12&theme=tokyonight-duo&hide_border=true&background=0B1220&ring=4F8CFF&fire=7C5CFC&currStreakLabel=4F8CFF" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=PrakharPurwar12&theme=default&hide_border=true&background=FFFFFF&ring=4F8CFF&fire=7C5CFC&currStreakLabel=4F8CFF" />
+  <img width="72%" alt="Prakhar Purwar's GitHub contribution streak" src="https://streak-stats.demolab.com/?user=PrakharPurwar12&theme=tokyonight-duo&hide_border=true&background=0B1220&ring=4F8CFF&fire=7C5CFC" />
 </picture>
 
-<br/><br/>
+<br /><br />
 
-<!-- Contribution Snake Animation (Hosted Directly on Your GitHub Repo) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PrakharPurwar12/PrakharPurwar12/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PrakharPurwar12/PrakharPurwar12/output/github-contribution-grid-snake.svg" />
-  <img width="92%" alt="Contribution Snake" src="https://raw.githubusercontent.com/PrakharPurwar12/PrakharPurwar12/output/github-contribution-grid-snake.svg" />
+  <img width="94%" alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/PrakharPurwar12/PrakharPurwar12/output/github-contribution-grid-snake.svg" />
 </picture>
 
 </div>
 
 <details>
-<summary><b>📚 Click to expand: Current Learning Roadmap & Skill Progression</b></summary>
-<br/>
+  <summary><b>Recent GitHub Activity Log</b></summary>
+  <br />
 
-```text
-🟢 Data Cleaning & Preprocessing   ████████████████████░   90%
-🟢 Exploratory Data Analysis       ███████████████████░░   85%
-🟡 Statistical Thinking            ████████████████░░░░░   75%
-🟡 ML Model Building & Evaluation  ████████████░░░░░░░░░   60%
-🟠 Feature Engineering & MLOps     ██████████░░░░░░░░░░░   50%
-🔵 Deep Learning & NLP             ██████░░░░░░░░░░░░░░░   30%
-```
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
 
 </details>
 
 ---
 
-## 🤝 Let's Build Together
+## Currently Exploring
+
+- **Statistical ML & Drift Monitoring:** Distribution shift detection, permutation testing, and model evaluation under real-world data drift
+- **Production ML & Data Engineering:** Reproducible feature pipelines, Spark optimization, and containerized model serving
+- **Agentic AI Workflows:** Deterministic tool-augmented reasoning with structured state validation
+
+---
+
+<a id="connect"></a>
+## Connect
 
 <div align="center">
 
-> *"Without data, you're just another person with an opinion."* — **W. Edwards Deming**
+Open to **Data Science, Machine Learning, and Data Analytics** internships, full-time roles, and technical collaborations.
 
-<br/>
+[![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PrakharPurwar12)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prakharpurwar/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-4F8CFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://prakharpurwar12.github.io/My-Website/)
+[![Resume](https://img.shields.io/badge/Resume-7C5CFC?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/13U5DjmTdKeXYO692snkqfoHPQh2G2B_2/view?usp=sharing)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:purwarprakhar00@gmail.com)
 
-**Interested in collaborating on Data Science, ML, or Analytics projects?**
+<br />
 
-[![Follow on GitHub](https://img.shields.io/badge/Follow_@PrakharPurwar12-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PrakharPurwar12)
-[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prakharpurwar/)
-[![Explore Portfolio](https://img.shields.io/badge/Explore_Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://prakharpurwar12.github.io/My-Website/)
-[![Send an Email](https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:purwarprakhar00@gmail.com)
-
-<br/>
-
-<!-- Matching Bottom Waving Footer -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:7c3aed&height=110&section=footer&text=Thanks%20for%20visiting!%20%E2%AD%90%20Star%20a%20repo%20if%20you%20found%20it%20helpful&fontSize=16&fontColor=ffffff&fontAlignY=65" alt="Footer Banner" />
+<sub><b>"Clean data, rigorous evaluation, and models built to solve real problems."</b></sub>
 
 </div>

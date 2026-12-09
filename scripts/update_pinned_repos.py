@@ -17,6 +17,14 @@ START_MARKER = "<!--START_SECTION:pinned-repos-->"
 END_MARKER = "<!--END_SECTION:pinned-repos-->"
 README_PATH = "README.md"
 MAX_REPOS = 6
+CURATED_PRIORITY = [
+    "FairSplit",
+    "Car-Price-Prediction-Model",
+    "loan-underwriting-agents",
+    "Smart_Food_Waste_Reduction_-_Meal_Optimization_System",
+    "powerBi-project",
+    "pep_project_pathvera",
+]
 
 
 def get_username():
@@ -44,7 +52,14 @@ def build_table(repos):
         if not r.get("fork")
         and r.get("name", "").lower() != os.environ.get("GITHUB_REPOSITORY", "").split("/")[-1].lower()
     ]
-    filtered.sort(key=lambda r: (r.get("stargazers_count", 0), r.get("updated_at", "")), reverse=True)
+    priority_index = {name.lower(): idx for idx, name in enumerate(CURATED_PRIORITY)}
+    filtered.sort(
+        key=lambda r: (
+            0 if r.get("name", "").lower() in priority_index else 1,
+            priority_index.get(r.get("name", "").lower(), 999),
+            -r.get("stargazers_count", 0),
+        )
+    )
     top = filtered[:MAX_REPOS]
 
     if not top:
