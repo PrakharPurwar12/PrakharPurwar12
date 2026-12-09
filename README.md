@@ -33,43 +33,22 @@
 <a id="about"></a>
 ## About Me
 
-<table>
-  <tr>
-    <td width="58%" valign="top">
-
-I am a final-year **B.Tech Computer Science and Engineering** student at **Lovely Professional University (LPU)** focused on **Data Science, Machine Learning, Artificial Intelligence, and Data Analytics**.
-
-I build end-to-end analytical and ML systems — from data hygiene, feature engineering, and statistical modeling to backend APIs and containerized deployments.
+I am a final-year **B.Tech Computer Science and Engineering** student at **Lovely Professional University (LPU)** focused on **Data Science, Machine Learning, Artificial Intelligence, and Data Analytics**. I build end-to-end analytical and ML systems — from data hygiene, feature engineering, and statistical modeling to backend APIs and containerized deployments.
 
 - **Core Focus:** Predictive modeling, exploratory data analysis (EDA), business intelligence, and multi-agent AI workflows
 - **Engineering Practice:** Shipping ML models behind Django REST APIs, Streamlit dashboards, Apache Spark pipelines, and Dockerized services
 - **Problem Solving:** 450+ DSA problems solved across LeetCode, Code360, and GeeksforGeeks
-- **Status:** Final-year placement candidate open to **Data Science, ML Engineering, and Data Analytics** roles
-
-    </td>
-    <td width="42%" valign="top">
+- **Availability:** Final-year placement candidate open to **Data Science, ML Engineering, and Data Analytics** roles
 
 ```python
 class PrakharPurwar:
     education = "B.Tech CSE @ LPU (Final Year)"
-    primary_focus = [
-        "Data Science",
-        "Machine Learning",
-        "Artificial Intelligence",
-        "Data Analytics",
-    ]
-    engineering_stack = [
-        "Python", "SQL", "Spark",
-        "Django REST", "Docker", "Power BI",
-    ]
+    primary_focus = ["Data Science", "Machine Learning", "AI", "Data Analytics"]
+    engineering_stack = ["Python", "SQL", "Spark", "Django REST", "Docker", "Power BI"]
 
     def approach(self) -> str:
         return "Clean data, rigorous evaluation, practical deployment."
 ```
-
-    </td>
-  </tr>
-</table>
 
 ---
 
@@ -217,7 +196,7 @@ class PrakharPurwar:
 - **Code360:** 175+ Problems Solved ([Profile](https://www.naukri.com/code360/profile/41cdd315-1bab-44cc-b4ea-1193ceececbd))
 - **GeeksforGeeks:** 75+ Problems Solved
 
-    </td>
+</td>
     <td width="48%" align="center" valign="middle">
       <a href="https://leetcode.com/u/eZci8M0apV/">
         <img width="100%" src="https://leetcard.jacoblin.cool/eZci8M0apV?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="Prakhar Purwar's LeetCode statistics and submission heatmap" />
