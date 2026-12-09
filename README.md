@@ -29,12 +29,40 @@
 <a id="about-me"></a>
 ## About Me
 
-I am a final-year B.Tech Computer Science and Engineering student at Lovely Professional University (LPU) focused on Data Science, Machine Learning, Artificial Intelligence, and Data Analytics. I build end-to-end analytical and ML systems — from data hygiene, feature engineering, and statistical modeling to backend APIs and containerized deployments.
+> 🎓 **I am a final-year B.Tech Computer Science and Engineering student at Lovely Professional University (LPU)** focused on **Data Science, Machine Learning, Artificial Intelligence, and Data Analytics**. I build end-to-end analytical and ML systems — from data hygiene, feature engineering, and statistical modeling to backend APIs and containerized deployments.
 
-- **Core Focus:** Predictive modeling, exploratory data analysis (EDA), business intelligence, and multi-agent AI workflows
-- **Engineering Practice:** Shipping ML models behind Django REST APIs, Streamlit dashboards, Apache Spark pipelines, and Dockerized services
-- **Problem Solving:** 422 LeetCode solved (Knight, 1884 rating), 175+ Code360, and 75+ GeeksforGeeks
-- **Availability:** Final-year placement candidate open to Data Science, Machine Learning Engineering, and Data Analytics roles
+<br />
+
+<table>
+  <tr>
+    <td>
+      <b>🔵 Core Focus</b><br />
+      Predictive modeling, exploratory data analysis (EDA), business intelligence, and multi-agent AI workflows
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>🟣 Engineering Practice</b><br />
+      Shipping ML models behind Django REST APIs, Streamlit dashboards, Apache Spark pipelines, and Dockerized services
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>⚡ Problem Solving</b><br />
+      <kbd><b>422</b></kbd> <b>LeetCode</b> solved (<kbd><b>Knight</b></kbd> · <kbd><b>1884</b></kbd> rating) &nbsp;·&nbsp; <kbd><b>175+</b></kbd> <b>Code360</b> &nbsp;·&nbsp; <kbd><b>75+</b></kbd> <b>GeeksforGeeks</b>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>💠 Availability</b><br />
+      Final-year placement candidate open to <b>Data Science, Machine Learning Engineering, and Data Analytics</b> roles
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<sub><code>// prakhar_purwar.py</code></sub>
 
 ```python
 class PrakharPurwar:
