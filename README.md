@@ -82,87 +82,58 @@ class PrakharPurwar:
 <a id="featured-projects"></a>
 ## Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/PrakharPurwar12/FairSplit">⚖️ FairSplit — Workload & Risk Intelligence Platform</a></h3>
-      <p>Full-stack project management platform combining heuristic team workload balancing, a <b>Scikit-learn Random Forest</b> delivery risk predictor, and automated self-healing AWS operations.</p>
-      <ul>
-        <li><b>ML & Analytics:</b> Velocity, deadline proximity, and load-based risk classification with smart reassignment suggestions.</li>
-        <li><b>Engineering & SRE:</b> React 19 + Django 6 DRF + PostgreSQL 16 + Terraform, Puppet 8, Ansible, and Nagios Core 4.</li>
-      </ul>
-      <p>
-        <a href="https://fair-split-5w3v.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-4F8CFF?style=flat-square&logo=vercel&logoColor=white" alt="FairSplit Live Demo" /></a>
-        <a href="https://github.com/PrakharPurwar12/FairSplit"><img src="https://img.shields.io/badge/Source_Code-1F2937?style=flat-square&logo=github&logoColor=white" alt="FairSplit Repository" /></a>
-      </p>
-      <p><code>Python</code> <code>Scikit-learn</code> <code>Django REST</code> <code>PostgreSQL</code> <code>React</code> <code>Docker</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/PrakharPurwar12/Car-Price-Prediction-Model">🚗 CarIntel — Distributed Vehicle Price Intelligence</a></h3>
-      <p>Distributed big-data analytics and resale valuation platform built on <b>Apache Spark 4.2.0</b>, evolving from a ~93% R² Scikit-learn Streamlit prototype into a Spark MLlib + GraphX system.</p>
-      <ul>
-        <li><b>ML Evaluation:</b> Spark MLlib <code>RandomForestRegressor</code> achieving <b>0.9000 Test R²</b> (0.9620 Train R², ₹147,816 RMSE) on 6,946 deduplicated records.</li>
-        <li><b>Graph & BI:</b> Scala GraphX bipartite PageRank network (6,985 vertices) + 4-page Streamlit dashboard + 12 Pytest tests.</li>
-      </ul>
-      <p>
-        <a href="https://github.com/PrakharPurwar12/Car-Price-Prediction-Model"><img src="https://img.shields.io/badge/Source_Code-1F2937?style=flat-square&logo=github&logoColor=white" alt="CarIntel Repository" /></a>
-      </p>
-      <p><code>PySpark</code> <code>Spark MLlib</code> <code>GraphX</code> <code>Random Forest</code> <code>Streamlit</code> <code>Pytest</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/PrakharPurwar12/loan-underwriting-agents">🏦 Loan Underwriting Agents — Multi-Agent AI</a></h3>
-      <p>Manager-worker multi-agent underwriting engine built with <b>Microsoft Semantic Kernel</b> and Pydantic shared state for auditable, policy-driven loan decisions.</p>
-      <ul>
-        <li><b>Architecture:</b> 5 specialist agents (Document, EMI, Affordability, Credit-History, Counter-Offer) orchestrated by an Underwriting Manager.</li>
-        <li><b>Reliability:</b> Deterministic financial rules, optional Groq LLM extraction with regex fallback, SHA-256 hash-chained run log, and 11 passing tests.</li>
-      </ul>
-      <p>
-        <a href="https://github.com/PrakharPurwar12/loan-underwriting-agents"><img src="https://img.shields.io/badge/Source_Code-1F2937?style=flat-square&logo=github&logoColor=white" alt="Loan Underwriting Agents Repository" /></a>
-      </p>
-      <p><code>Python</code> <code>Semantic Kernel</code> <code>Pydantic</code> <code>Multi-Agent AI</code> <code>Pytest</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/PrakharPurwar12/powerBi-project">📊 Retail Sales Performance Dashboard — Power BI</a></h3>
-      <p>Multi-year (2023–2025) business intelligence solution analyzing customer behavior, product Pareto dynamics, and regional revenue across 4 interactive dashboard views.</p>
-      <ul>
-        <li><b>Scale & KPIs:</b> Modeled <b>~293K transactions</b>, <b>~87K unique customers</b>, and <b>410.47M total revenue</b> using Power Query and DAX.</li>
-        <li><b>Insights:</b> Customer segment breakdown, drillthrough customer profiling, peak-month seasonality, and brand-by-country treemaps.</li>
-      </ul>
-      <p>
-        <a href="https://github.com/PrakharPurwar12/powerBi-project"><img src="https://img.shields.io/badge/Repository_%26_Report-1F2937?style=flat-square&logo=github&logoColor=white" alt="Power BI Project Repository" /></a>
-      </p>
-      <p><code>Power BI</code> <code>Power Query</code> <code>DAX</code> <code>Data Modeling</code> <code>Business Intelligence</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/PrakharPurwar12/Smart_Food_Waste_Reduction_-_Meal_Optimization_System">🥗 Smart Food Waste Reduction & Meal Optimization</a></h3>
-      <p>AI-driven institutional catering platform that forecasts daily meal demand to minimize hostel food waste while streamlining student meal bookings.</p>
-      <ul>
-        <li><b>ML Pipeline:</b> <code>RandomForestRegressor</code> trained on historical bookings with automated periodic retraining via APScheduler.</li>
-        <li><b>Deployment:</b> Django 6 DRF + React 19 + PostgreSQL + Nginx orchestrated with Docker Compose.</li>
-      </ul>
-      <p>
-        <a href="https://github.com/PrakharPurwar12/Smart_Food_Waste_Reduction_-_Meal_Optimization_System"><img src="https://img.shields.io/badge/Source_Code-1F2937?style=flat-square&logo=github&logoColor=white" alt="Smart Food Waste Reduction Repository" /></a>
-      </p>
-      <p><code>Scikit-learn</code> <code>Django REST</code> <code>React</code> <code>PostgreSQL</code> <code>Docker</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/PrakharPurwar12/pep_project_pathvera">🧭 PathVera — AI Career & Skill-Gap Recommender</a></h3>
-      <p>NLP-powered career recommendation platform that parses resumes, extracts technical skills, and matches candidates to industry roles via semantic similarity.</p>
-      <ul>
-        <li><b>ML & AI:</b> Sentence embeddings for semantic skill matching, skill-gap identification, and Gemini API contextual career chat.</li>
-        <li><b>Backend:</b> Modular Django REST Framework APIs with interactive career dashboard visualizations.</li>
-      </ul>
-      <p>
-        <a href="https://github.com/PrakharPurwar12/pep_project_pathvera"><img src="https://img.shields.io/badge/Source_Code-1F2937?style=flat-square&logo=github&logoColor=white" alt="PathVera Repository" /></a>
-      </p>
-      <p><code>Python</code> <code>NLP</code> <code>Embeddings</code> <code>Gemini API</code> <code>Django REST</code></p>
-    </td>
-  </tr>
-</table>
+### 1. [FairSplit — Intelligent Workload Balancing & Risk Prediction Platform](https://github.com/PrakharPurwar12/FairSplit)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-4F8CFF?style=flat-square&logo=vercel&logoColor=white)](https://fair-split-5w3v.vercel.app/)
+[![Source Code](https://img.shields.io/badge/Source_Code-1F2937?style=flat-square&logo=github&logoColor=white)](https://github.com/PrakharPurwar12/FairSplit)
+
+- **Problem & Solution:** Engineering teams face uneven task distribution, skill-to-task mismatches, and late sprint bottleneck detection. FairSplit combines heuristic workload balancing with ML-based delivery risk prediction and self-healing cloud operations.
+- **Architecture & Stack:** `React 19` + `Vite` SPA, `Django 6` / `DRF 3.15` REST API, `PostgreSQL 16`, `Scikit-learn 1.4` (`RandomForestClassifier`), `Docker Compose`, `Terraform 1.14`, `Puppet 8`, `Ansible 2.16`, and `Nagios Core 4` + NRPE on AWS (`ap-south-1`).
+- **Key Contribution & Results:** Engineered multi-factor task scoring, real-time risk classification on progress updates with reassignment rationale, and automated Nagios-to-Ansible container remediation over AWS SSM.
+
+---
+
+### 2. [CarIntel — Distributed Vehicle Market Intelligence & Price Prediction](https://github.com/PrakharPurwar12/Car-Price-Prediction-Model)
+[![Source Code](https://img.shields.io/badge/Source_Code-1F2937?style=flat-square&logo=github&logoColor=white)](https://github.com/PrakharPurwar12/Car-Price-Prediction-Model)
+
+- **Problem & Solution:** Secondary vehicle pricing suffers from noisy, multi-unit listings and category-leakage crashes. Evolved an initial ~93% R² Scikit-learn Streamlit prototype into a distributed big-data valuation and market-graph platform.
+- **Architecture & Stack:** `Apache Spark 4.2.0` (`PySpark` ETL & Spark SQL), `Spark MLlib` (`RandomForestRegressor`, `GBTRegressor`), `Scala 2.13` `GraphX`, `Streamlit` 4-page dashboard, and `Pytest`.
+- **Key Contribution & Results:** Enforced deduplicated Parquet pipelines (**6,946** clean records) with `StringIndexer(handleInvalid="keep")` achieving **0.9000 Test R²** (**0.9620 Train R²**, **₹147,816 RMSE**, **₹81,699 MAE**), built a **6,985-vertex / 20,838-edge** GraphX PageRank network, and verified with **12 passing Pytest tests**.
+
+---
+
+### 3. [Loan Underwriting Agents — Multi-Agent AI Decision Engine](https://github.com/PrakharPurwar12/loan-underwriting-agents)
+[![Source Code](https://img.shields.io/badge/Source_Code-1F2937?style=flat-square&logo=github&logoColor=white)](https://github.com/PrakharPurwar12/loan-underwriting-agents)
+
+- **Problem & Solution:** Pure LLM underwriting is non-deterministic and hard to audit. Built a manager-worker multi-agent system that separates natural-language field extraction from deterministic financial policy enforcement.
+- **Architecture & Stack:** `Python`, `Microsoft Semantic Kernel`, `Pydantic` (`ApplicantRecord` shared state), optional `Groq` LLM extraction with regex fallback, and SHA-256 hash-chained `logs/run_log.jsonl`.
+- **Key Contribution & Results:** Orchestrated 5 specialist agents (Document, EMI, Affordability, Credit-History, Counter-Offer) enforcing a 40% obligation-to-income cap, generating verified counter-offers, and passing **11 automated scenario tests**.
+
+---
+
+### 4. [Retail Sales Performance Dashboard — Power BI](https://github.com/PrakharPurwar12/powerBi-project)
+[![Repository & Report](https://img.shields.io/badge/Repository_%26_Report-1F2937?style=flat-square&logo=github&logoColor=white)](https://github.com/PrakharPurwar12/powerBi-project)
+
+- **Problem & Solution:** Static retail spreadsheets hide multi-year seasonality, Pareto product concentration, and customer-segment profitability. Built an interactive 4-page Power BI intelligence solution covering **2023–2025**.
+- **Architecture & Stack:** `Microsoft Power BI`, `Power Query` ETL, `DAX` measures, flat-table analytical data model, and drillthrough reporting.
+- **Key Contribution & Results:** Modeled **293K transactions**, **87K unique customers**, **300K products sold**, and **410.47M total revenue** (`4.73K` revenue/customer, `3.16` avg rating), surfacing **April** peak seasonality, `Premium` vs. `Regular`/`New` segment dynamics, and regional brand performance.
+
+---
+
+### 5. [Smart Food Waste Reduction & Meal Optimization System](https://github.com/PrakharPurwar12/Smart_Food_Waste_Reduction_-_Meal_Optimization_System)
+[![Source Code](https://img.shields.io/badge/Source_Code-1F2937?style=flat-square&logo=github&logoColor=white)](https://github.com/PrakharPurwar12/Smart_Food_Waste_Reduction_-_Meal_Optimization_System)
+
+- **Problem & Solution:** Institutional mess halls over-prepare meals due to unpredictable student attendance. Built a predictive catering platform that forecasts daily headcount and streamlines meal bookings.
+- **Architecture & Stack:** `Scikit-learn` (`RandomForestRegressor`), `APScheduler` automated retraining, `Django 6` / `DRF` with JWT RBAC, `React 19`, `PostgreSQL`, `Nginx`, and `Docker Compose`.
+- **Key Contribution & Results:** Engineered rolling-attendance and calendar-signal forecasting behind kitchen prep dashboards and student booking APIs in a multi-container deployment.
+
+---
+
+### 6. [PathVera — AI Career Path & Skill-Gap Recommender](https://github.com/PrakharPurwar12/pep_project_pathvera)
+[![Source Code](https://img.shields.io/badge/Source_Code-1F2937?style=flat-square&logo=github&logoColor=white)](https://github.com/PrakharPurwar12/pep_project_pathvera)
+
+- **Problem & Solution:** Students struggle to map their resume skills to target industry roles and identify missing competencies. Built an NLP-powered career recommendation and skill-gap platform.
+- **Architecture & Stack:** `Python`, `Django` / `DRF`, NLP sentence embeddings & cosine semantic matching, `Gemini API`, and interactive career dashboards.
+- **Key Contribution & Results:** Implemented resume parsing, embedding-based role matching, skill-gap extraction, and contextual AI career guidance via modular REST APIs.
 
 <details>
   <summary><b>Visual Showcase — Dashboards & ML Outputs</b></summary>
@@ -200,10 +171,6 @@ class PrakharPurwar:
 <a id="certifications--dsa"></a>
 ## Certifications & Problem Solving
 
-<table>
-  <tr>
-    <td width="52%" valign="top">
-
 ### Verified Credentials
 - **AI Database Certified Foundations Associate** — *Oracle* (Jul 2026)
 - **Programming for Data Science** — *Coursera* (Dec 2025)
@@ -212,18 +179,15 @@ class PrakharPurwar:
 - **Responsive Web Design** — *FreeCodeCamp* (Nov 2023)
 
 ### Coding Platforms
-- **LeetCode:** 422 Problems Solved (139 Easy · 202 Medium · 81 Hard) · **Knight** (1,884 Rating, Top 5.24%) ([Profile](https://leetcode.com/u/eZci8M0apV/))
+- **LeetCode:** 422 Problems Solved (`139` Easy · `202` Medium · `81` Hard) · **Knight** (`1,884` Rating, Top `5.24%`) ([Profile](https://leetcode.com/u/eZci8M0apV/))
 - **Code360:** 175+ Problems Solved ([Profile](https://www.naukri.com/code360/profile/41cdd315-1bab-44cc-b4ea-1193ceececbd))
 - **GeeksforGeeks:** 75+ Problems Solved
 
-</td>
-    <td width="48%" align="center" valign="middle">
-      <a href="https://leetcode.com/u/eZci8M0apV/">
-        <img width="100%" src="https://leetcard.jacoblin.cool/eZci8M0apV?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="Prakhar Purwar's LeetCode statistics and submission heatmap" />
-      </a>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <a href="https://leetcode.com/u/eZci8M0apV/">
+    <img width="540" src="https://leetcard.jacoblin.cool/eZci8M0apV?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="Prakhar Purwar's LeetCode statistics and submission heatmap" />
+  </a>
+</div>
 
 ---
 
@@ -247,15 +211,6 @@ class PrakharPurwar:
 </picture>
 
 </div>
-
-<details>
-  <summary><b>Recent GitHub Activity Log</b></summary>
-  <br />
-
-<!--START_SECTION:activity-->
-<!--END_SECTION:activity-->
-
-</details>
 
 ---
 
