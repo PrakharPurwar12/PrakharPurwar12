@@ -6,20 +6,20 @@
 <br />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=900&color=4F8CFF&center=true&vCenter=true&width=760&height=42&lines=Data+Science+%26+Machine+Learning+Engineer+(B.Tech+CSE);Building+Predictive+Models%2C+Multi-Agent+AI+%26+Spark+Pipelines;Turning+Complex+Data+into+Scalable+Engineering+Decisions" alt="Animated role summary" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3600&pause=1100&color=4F8CFF&center=true&vCenter=true&width=760&height=44&lines=Data+Science+%C2%B7+Machine+Learning+%C2%B7+AI+Engineer;Building+Intelligent+%26+Data-Driven+Systems;From+Predictive+Modeling+to+Production+Deployment;Exploring+Scalable+AI+%26+Analytics+Solutions" alt="Animated role and focus summary" />
 </a>
 
 <br />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prakharpurwar/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-4F8CFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://prakharpurwar12.github.io/My-Website/)
-[![Resume](https://img.shields.io/badge/Resume-7C5CFC?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/13U5DjmTdKeXYO692snkqfoHPQh2G2B_2/view?usp=sharing)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/eZci8M0apV/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:purwarprakhar00@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prakharpurwar/)&nbsp;
+[![Portfolio](https://img.shields.io/badge/Portfolio-4F8CFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://prakharpurwar12.github.io/My-Website/)&nbsp;
+[![Resume](https://img.shields.io/badge/Resume-7C5CFC?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/13U5DjmTdKeXYO692snkqfoHPQh2G2B_2/view?usp=sharing)&nbsp;
+[![LeetCode](https://img.shields.io/badge/LeetCode-1F2937?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/eZci8M0apV/)&nbsp;
+[![Email](https://img.shields.io/badge/Email-1F2937?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:purwarprakhar00@gmail.com)
 
-<br />
+<br /><br />
 
-**[About](#about-me)** · **[Ecosystem](#technology-ecosystem)** · **[Projects](#featured-projects)** · **[Statistics](#github--coding-statistics)** · **[Journey](#learning-journey)** · **[Certifications](#certifications--achievements)** · **[Activity](#contribution-activity)** · **[Connect](#lets-connect)**
+**[About](#about-me)** &nbsp;·&nbsp; **[Ecosystem](#technology-ecosystem)** &nbsp;·&nbsp; **[Projects](#featured-projects)** &nbsp;·&nbsp; **[Statistics](#github--coding-statistics)** &nbsp;·&nbsp; **[Journey](#learning-journey)** &nbsp;·&nbsp; **[Certifications](#certifications--achievements)** &nbsp;·&nbsp; **[Activity](#contribution-activity)** &nbsp;·&nbsp; **[Connect](#lets-connect)**
 
 </div>
 
