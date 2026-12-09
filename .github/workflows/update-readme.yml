@@ -45,7 +45,7 @@ jobs:
 
       - name: Commit and push changes
         run: |
-          git add README.md
-          git diff --staged --quiet || git commit -m "chore: auto-update README (activity + pinned repos)"
+          git add README.md assets/banner.svg
+          git diff --staged --quiet || git commit -m "chore: auto-update README (activity + pinned repos + banner)"
           git pull --rebase origin main
           git push

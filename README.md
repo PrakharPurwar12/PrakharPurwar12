@@ -26,6 +26,12 @@
 
 **[About](#about)** · **[Tech Stack](#tech-stack)** · **[Featured Projects](#featured-projects)** · **[Certifications & DSA](#certifications--dsa)** · **[GitHub Activity](#github-activity)** · **[Connect](#connect)**
 
+<br />
+
+| 🏆 LeetCode Knight | 🧩 670+ DSA Solved | ⚡ Spark MLlib + GraphX | 📊 Power BI at Scale |
+| :---: | :---: | :---: | :---: |
+| **1,884** Rating (Top **5.24%**) | **422** LC · **175+** Code360 · **75+** GFG | **0.90** Test R² on **6,946** Records | **293K** Transactions · **410.47M** Revenue |
+
 </div>
 
 ---
@@ -157,6 +163,20 @@ class PrakharPurwar:
     </td>
   </tr>
 </table>
+
+<details>
+  <summary><b>Visual Showcase — Dashboards & ML Outputs</b></summary>
+  <br />
+
+| CarIntel — Streamlit Valuation Dashboard | CarIntel — Predicted vs. Actual (Spark MLlib) |
+| :---: | :---: |
+| <img src="https://raw.githubusercontent.com/PrakharPurwar12/Car-Price-Prediction-Model/main/reports/figures/out_1_dashboard_main.png" alt="CarIntel Streamlit Dashboard" width="100%" /> | <img src="https://raw.githubusercontent.com/PrakharPurwar12/Car-Price-Prediction-Model/main/reports/figures/fig4_17_pred_vs_actual.png" alt="CarIntel Predicted vs Actual Plot" width="100%" /> |
+
+| CarIntel — GraphX PageRank Network | Personal Portfolio — Live Preview |
+| :---: | :---: |
+| <img src="https://raw.githubusercontent.com/PrakharPurwar12/Car-Price-Prediction-Model/main/visualizations/graphx/pagerank_analysis.png" alt="CarIntel GraphX PageRank Analysis" width="100%" /> | <img src="https://raw.githubusercontent.com/PrakharPurwar12/My-Website/main/assets/images/portfolio-landing-preview.png" alt="Prakhar Purwar Portfolio Landing Page" width="100%" /> |
+
+</details>
 
 <details>
   <summary><b>View Automated Top Repositories Table</b></summary>

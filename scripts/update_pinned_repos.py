@@ -12,10 +12,14 @@ import re
 import sys
 import urllib.request
 import json
+from datetime import datetime, timezone
 
 START_MARKER = "<!--START_SECTION:pinned-repos-->"
 END_MARKER = "<!--END_SECTION:pinned-repos-->"
 README_PATH = "README.md"
+BANNER_PATH = os.path.join("assets", "banner.svg")
+BANNER_START = "<!--LIVE_STATS-->"
+BANNER_END = "<!--/LIVE_STATS-->"
 MAX_REPOS = 6
 CURATED_PRIORITY = [
     "FairSplit",
@@ -104,6 +108,32 @@ def update_readme(table_md):
         print("No changes to pinned-repos section.")
 
 
+def update_banner_svg(repos):
+    if not os.path.exists(BANNER_PATH):
+        return
+    non_fork = [r for r in repos if not r.get("fork")]
+    public_count = len(repos)
+    total_stars = sum(r.get("stargazers_count", 0) for r in non_fork)
+    synced = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    live_text = (
+        f"github.com/PrakharPurwar12  //  {public_count} Public Repos  •  "
+        f"{total_stars} Stars  •  Synced {synced}"
+    )
+
+    with open(BANNER_PATH, "r", encoding="utf-8") as f:
+        svg = f.read()
+
+    pattern = re.compile(re.escape(BANNER_START) + r".*?" + re.escape(BANNER_END), re.DOTALL)
+    if not pattern.search(svg):
+        return
+
+    new_svg = pattern.sub(f"{BANNER_START}{live_text}{BANNER_END}", svg)
+    if new_svg != svg:
+        with open(BANNER_PATH, "w", encoding="utf-8") as f:
+            f.write(new_svg)
+        print("assets/banner.svg live stats updated.")
+
+
 def main():
     token = os.environ.get("GITHUB_TOKEN")
     if not token:
@@ -114,6 +144,7 @@ def main():
     repos = fetch_repos(username, token)
     table_md = build_table(repos)
     update_readme(table_md)
+    update_banner_svg(repos)
 
 
 if __name__ == "__main__":

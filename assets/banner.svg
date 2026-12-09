@@ -168,7 +168,7 @@
 
     <!-- Subtle Bottom Tagline -->
     <text x="2" y="224" font-family="'JetBrains Mono', Consolas, monospace" font-size="12.5" fill="#64748B">
-      github.com/PrakharPurwar12  //  Final-Year Placement Candidate
+      <!--LIVE_STATS-->github.com/PrakharPurwar12  //  30 Public Repos  •  Final-Year Placement Candidate<!--/LIVE_STATS-->
     </text>
   </g>
 
