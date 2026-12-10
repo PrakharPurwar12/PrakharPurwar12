@@ -6,20 +6,20 @@
 <br />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3600&pause=1100&color=4F8CFF&center=true&vCenter=true&width=760&height=44&lines=Data+Science+%C2%B7+Machine+Learning+%C2%B7+AI+Engineer;Building+Intelligent+%26+Data-Driven+Systems;From+Predictive+Modeling+to+Production+Deployment;Exploring+Scalable+AI+%26+Analytics+Solutions" alt="Animated role and focus summary" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=900&color=4F8CFF&center=true&vCenter=true&width=760&height=42&lines=Data+Science+%26+Machine+Learning+Engineer+(B.Tech+CSE);Building+Predictive+Models%2C+Multi-Agent+AI+%26+Spark+Pipelines;Turning+Complex+Data+into+Scalable+Engineering+Decisions" alt="Animated role summary" />
 </a>
 
 <br />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prakharpurwar/)&nbsp;
-[![Portfolio](https://img.shields.io/badge/Portfolio-4F8CFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://prakharpurwar12.github.io/My-Website/)&nbsp;
-[![Resume](https://img.shields.io/badge/Resume-7C5CFC?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/13U5DjmTdKeXYO692snkqfoHPQh2G2B_2/view?usp=sharing)&nbsp;
-[![LeetCode](https://img.shields.io/badge/LeetCode-1F2937?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/eZci8M0apV/)&nbsp;
-[![Email](https://img.shields.io/badge/Email-1F2937?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:purwarprakhar00@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prakharpurwar/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-4F8CFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://prakharpurwar12.github.io/My-Website/)
+[![Resume](https://img.shields.io/badge/Resume-7C5CFC?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/13U5DjmTdKeXYO692snkqfoHPQh2G2B_2/view?usp=sharing)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/eZci8M0apV/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:purwarprakhar00@gmail.com)
 
-<br /><br />
+<br />
 
-**[About](#about-me)** &nbsp;·&nbsp; **[Ecosystem](#technology-ecosystem)** &nbsp;·&nbsp; **[Projects](#featured-projects)** &nbsp;·&nbsp; **[Statistics](#github--coding-statistics)** &nbsp;·&nbsp; **[Journey](#learning-journey)** &nbsp;·&nbsp; **[Certifications](#certifications--achievements)** &nbsp;·&nbsp; **[Activity](#contribution-activity)** &nbsp;·&nbsp; **[Connect](#lets-connect)**
+**[About](#about-me)** · **[Ecosystem](#technology-ecosystem)** · **[Projects](#featured-projects)** · **[Statistics](#github--coding-statistics)** · **[Journey](#learning-journey)** · **[Certifications](#certifications--achievements)** · **[Activity](#contribution-activity)** · **[Connect](#lets-connect)**
 
 </div>
 
@@ -29,40 +29,12 @@
 <a id="about-me"></a>
 ## About Me
 
-> 🎓 **I am a final-year B.Tech Computer Science and Engineering student at Lovely Professional University (LPU)** focused on **Data Science, Machine Learning, Artificial Intelligence, and Data Analytics**. I build end-to-end analytical and ML systems — from data hygiene, feature engineering, and statistical modeling to backend APIs and containerized deployments.
+I am a final-year B.Tech Computer Science and Engineering student at Lovely Professional University (LPU) focused on Data Science, Machine Learning, Artificial Intelligence, and Data Analytics. I build end-to-end analytical and ML systems — from data hygiene, feature engineering, and statistical modeling to backend APIs and containerized deployments.
 
-<br />
-
-<table>
-  <tr>
-    <td>
-      <b>🔵 Core Focus</b><br />
-      Predictive modeling, exploratory data analysis (EDA), business intelligence, and multi-agent AI workflows
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <b>🟣 Engineering Practice</b><br />
-      Shipping ML models behind Django REST APIs, Streamlit dashboards, Apache Spark pipelines, and Dockerized services
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <b>⚡ Problem Solving</b><br />
-      <kbd><b>422</b></kbd> <b>LeetCode</b> solved (<kbd><b>Knight</b></kbd> · <kbd><b>1884</b></kbd> rating) &nbsp;·&nbsp; <kbd><b>175+</b></kbd> <b>Code360</b> &nbsp;·&nbsp; <kbd><b>75+</b></kbd> <b>GeeksforGeeks</b>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <b>💠 Availability</b><br />
-      Final-year placement candidate open to <b>Data Science, Machine Learning Engineering, and Data Analytics</b> roles
-    </td>
-  </tr>
-</table>
-
-<br />
-
-<sub><code>// prakhar_purwar.py</code></sub>
+- **Core Focus:** Predictive modeling, exploratory data analysis (EDA), business intelligence, and multi-agent AI workflows
+- **Engineering Practice:** Shipping ML models behind Django REST APIs, Streamlit dashboards, Apache Spark pipelines, and Dockerized services
+- **Problem Solving:** 422 LeetCode solved (Knight, 1884 rating), 175+ Code360, and 75+ GeeksforGeeks
+- **Availability:** Final-year placement candidate open to Data Science, Machine Learning Engineering, and Data Analytics roles
 
 ```python
 class PrakharPurwar:
