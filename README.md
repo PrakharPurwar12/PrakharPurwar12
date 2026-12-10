@@ -33,7 +33,7 @@ I am a final-year B.Tech Computer Science and Engineering student at Lovely Prof
 
 - **Core Focus:** Predictive modeling, exploratory data analysis (EDA), business intelligence, and multi-agent AI workflows
 - **Engineering Practice:** Shipping ML models behind Django REST APIs, Streamlit dashboards, Apache Spark pipelines, and Dockerized services
-- **Problem Solving:** 422 LeetCode solved (Knight, 1884 rating), 175+ Code360, and 75+ GeeksforGeeks
+- **Problem Solving:** 423 LeetCode solved (Knight, 1884 rating), 175+ Code360, and 75+ GeeksforGeeks
 - **Availability:** Final-year placement candidate open to Data Science, Machine Learning Engineering, and Data Analytics roles
 
 ```python
@@ -194,7 +194,7 @@ class PrakharPurwar:
 
 </div>
 
-- **LeetCode:** 422 Solved (`139` Easy · `202` Medium · `81` Hard) · **Knight** (`1884` Rating, Top `5.24%`) ([Profile](https://leetcode.com/u/eZci8M0apV/))
+- **LeetCode:** 423 Solved (`139` Easy · `203` Medium · `81` Hard) · **Knight** (`1884` Rating, Top `5.25%`) ([Profile](https://leetcode.com/u/eZci8M0apV/))
 - **Code360:** 175+ Problems Solved ([Profile](https://www.naukri.com/code360/profile/41cdd315-1bab-44cc-b4ea-1193ceececbd))
 - **GeeksforGeeks:** 75+ Problems Solved
 
@@ -258,8 +258,8 @@ class PrakharPurwar:
 
 | Repository | Primary Language | Stars | Last Pushed |
 | :--- | :--- | --: | :--- |
+| [Programming_Practice](https://github.com/PrakharPurwar12/Programming_Practice) | Jupyter Notebook | 2 | 2026-12-10 |
 | [INT333-DevOps-Advanced-Configuration-management](https://github.com/PrakharPurwar12/INT333-DevOps-Advanced-Configuration-management) | — | 0 | 2026-12-09 |
-| [Programming_Practice](https://github.com/PrakharPurwar12/Programming_Practice) | Jupyter Notebook | 2 | 2026-12-09 |
 | [FairSplit](https://github.com/PrakharPurwar12/FairSplit) | JavaScript | 2 | 2026-11-30 |
 | [Car-Price-Prediction-Model](https://github.com/PrakharPurwar12/Car-Price-Prediction-Model) | Jupyter Notebook | 2 | 2026-11-17 |
 | [loan-underwriting-agents](https://github.com/PrakharPurwar12/loan-underwriting-agents) | Python | 0 | 2026-11-13 |

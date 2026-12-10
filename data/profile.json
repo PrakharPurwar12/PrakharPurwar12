@@ -68,17 +68,17 @@
       "total_forks": 2,
       "recent_repos": [
         {
-          "name": "INT333-DevOps-Advanced-Configuration-management",
-          "url": "https://github.com/PrakharPurwar12/INT333-DevOps-Advanced-Configuration-management",
-          "language": "—",
-          "stars": 0,
-          "pushed_at": "2026-12-09"
-        },
-        {
           "name": "Programming_Practice",
           "url": "https://github.com/PrakharPurwar12/Programming_Practice",
           "language": "Jupyter Notebook",
           "stars": 2,
+          "pushed_at": "2026-12-10"
+        },
+        {
+          "name": "INT333-DevOps-Advanced-Configuration-management",
+          "url": "https://github.com/PrakharPurwar12/INT333-DevOps-Advanced-Configuration-management",
+          "language": "—",
+          "stars": 0,
           "pushed_at": "2026-12-09"
         },
         {
@@ -104,20 +104,20 @@
         }
       ],
       "status": "ok",
-      "last_updated": "2026-12-10T02:01:43Z"
+      "last_updated": "2026-12-10T21:42:33Z"
     },
     "leetcode": {
       "username": "eZci8M0apV",
-      "total_solved": 422,
+      "total_solved": 423,
       "easy_solved": 139,
-      "medium_solved": 202,
+      "medium_solved": 203,
       "hard_solved": 81,
       "contest_rating": 1884,
-      "global_ranking": 45685,
-      "top_percentage": 5.24,
+      "global_ranking": 45805,
+      "top_percentage": 5.25,
       "badge": "Knight",
       "status": "ok",
-      "last_updated": "2026-12-10T02:01:44Z"
+      "last_updated": "2026-12-10T21:42:33Z"
     }
   }
 }
