@@ -258,7 +258,7 @@ class PrakharPurwar:
 
 | Repository | Primary Language | Stars | Last Pushed |
 | :--- | :--- | --: | :--- |
-| [Programming_Practice](https://github.com/PrakharPurwar12/Programming_Practice) | Jupyter Notebook | 2 | 2026-12-10 |
+| [Programming_Practice](https://github.com/PrakharPurwar12/Programming_Practice) | Jupyter Notebook | 2 | 2026-12-11 |
 | [INT333-DevOps-Advanced-Configuration-management](https://github.com/PrakharPurwar12/INT333-DevOps-Advanced-Configuration-management) | — | 0 | 2026-12-09 |
 | [FairSplit](https://github.com/PrakharPurwar12/FairSplit) | JavaScript | 2 | 2026-11-30 |
 | [Car-Price-Prediction-Model](https://github.com/PrakharPurwar12/Car-Price-Prediction-Model) | Jupyter Notebook | 2 | 2026-11-17 |
