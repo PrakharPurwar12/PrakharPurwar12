@@ -194,7 +194,7 @@ class PrakharPurwar:
 
 </div>
 
-- **LeetCode:** 429 Solved (`140` Easy · `207` Medium · `82` Hard) · **Knight** (`1884` Rating, Top `5.25%`) ([Profile](https://leetcode.com/u/eZci8M0apV/))
+- **LeetCode:** 429 Solved (`140` Easy · `207` Medium · `82` Hard) · **Knight** (`1884` Rating, Top `5.26%`) ([Profile](https://leetcode.com/u/eZci8M0apV/))
 - **Code360:** 175+ Problems Solved ([Profile](https://www.naukri.com/code360/profile/41cdd315-1bab-44cc-b4ea-1193ceececbd))
 - **GeeksforGeeks:** 75+ Problems Solved
 
