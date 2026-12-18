@@ -72,7 +72,7 @@
           "url": "https://github.com/PrakharPurwar12/Programming_Practice",
           "language": "Jupyter Notebook",
           "stars": 2,
-          "pushed_at": "2026-12-17"
+          "pushed_at": "2026-12-18"
         },
         {
           "name": "INT333-DevOps-Advanced-Configuration-management",
@@ -104,20 +104,20 @@
         }
       ],
       "status": "ok",
-      "last_updated": "2026-12-18T17:11:24Z"
+      "last_updated": "2026-12-18T21:27:55Z"
     },
     "leetcode": {
       "username": "eZci8M0apV",
-      "total_solved": 429,
+      "total_solved": 430,
       "easy_solved": 140,
       "medium_solved": 207,
-      "hard_solved": 82,
+      "hard_solved": 83,
       "contest_rating": 1884,
       "global_ranking": 45892,
       "top_percentage": 5.26,
       "badge": "Knight",
       "status": "ok",
-      "last_updated": "2026-12-18T17:11:25Z"
+      "last_updated": "2026-12-18T21:27:55Z"
     }
   }
 }
