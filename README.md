@@ -9,7 +9,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=900&color=4F8CFF&center=true&vCenter=true&width=760&height=42&lines=Data+Science+%26+Machine+Learning+Engineer+(B.Tech+CSE);Building+Predictive+Models%2C+Multi-Agent+AI+%26+Spark+Pipelines;Turning+Complex+Data+into+Scalable+Engineering+Decisions" alt="Animated role summary" />
 </a>
 
-
 <br />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prakharpurwar/)
@@ -34,7 +33,7 @@ I am a final-year B.Tech Computer Science and Engineering student at Lovely Prof
 
 - **Core Focus:** Predictive modeling, exploratory data analysis (EDA), business intelligence, and multi-agent AI workflows
 - **Engineering Practice:** Shipping ML models behind Django REST APIs, Streamlit dashboards, Apache Spark pipelines, and Dockerized services
-- **Problem Solving:** 430 LeetCode solved (Knight, 1884 rating), 175+ Code360, and 75+ GeeksforGeeks
+- **Problem Solving:** 431 LeetCode solved (Knight, 1884 rating), 175+ Code360, and 75+ GeeksforGeeks
 - **Availability:** Final-year placement candidate open to Data Science, Machine Learning Engineering, and Data Analytics roles
 
 ```python
@@ -195,7 +194,7 @@ class PrakharPurwar:
 
 </div>
 
-- **LeetCode:** 430 Solved (`140` Easy · `207` Medium · `83` Hard) · **Knight** (`1884` Rating, Top `5.26%`) ([Profile](https://leetcode.com/u/eZci8M0apV/))
+- **LeetCode:** 431 Solved (`141` Easy · `207` Medium · `83` Hard) · **Knight** (`1884` Rating, Top `5.26%`) ([Profile](https://leetcode.com/u/eZci8M0apV/))
 - **Code360:** 175+ Problems Solved ([Profile](https://www.naukri.com/code360/profile/41cdd315-1bab-44cc-b4ea-1193ceececbd))
 - **GeeksforGeeks:** 75+ Problems Solved
 
@@ -259,7 +258,7 @@ class PrakharPurwar:
 
 | Repository | Primary Language | Stars | Last Pushed |
 | :--- | :--- | --: | :--- |
-| [Programming_Practice](https://github.com/PrakharPurwar12/Programming_Practice) | Jupyter Notebook | 2 | 2026-12-18 |
+| [Programming_Practice](https://github.com/PrakharPurwar12/Programming_Practice) | Jupyter Notebook | 2 | 2026-12-19 |
 | [INT333-DevOps-Advanced-Configuration-management](https://github.com/PrakharPurwar12/INT333-DevOps-Advanced-Configuration-management) | — | 0 | 2026-12-09 |
 | [FairSplit](https://github.com/PrakharPurwar12/FairSplit) | JavaScript | 2 | 2026-11-30 |
 | [Car-Price-Prediction-Model](https://github.com/PrakharPurwar12/Car-Price-Prediction-Model) | Jupyter Notebook | 2 | 2026-11-17 |
