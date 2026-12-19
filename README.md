@@ -9,6 +9,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3600&pause=1100&color=4F8CFF&center=true&vCenter=true&width=760&height=44&lines=Data+Science+%C2%B7+Machine+Learning+%C2%B7+AI+Engineer;Building+Intelligent+%26+Data-Driven+Systems;From+Predictive+Modeling+to+Production+Deployment;Exploring+Scalable+AI+%26+Analytics+Solutions" alt="Animated role and focus summary" />
 </a>
 
+
 <br />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prakharpurwar/)&nbsp;
