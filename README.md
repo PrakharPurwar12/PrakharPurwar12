@@ -33,7 +33,7 @@ I am a final-year B.Tech Computer Science and Engineering student at Lovely Prof
 
 - **Core Focus:** Predictive modeling, exploratory data analysis (EDA), business intelligence, and multi-agent AI workflows
 - **Engineering Practice:** Shipping ML models behind Django REST APIs, Streamlit dashboards, Apache Spark pipelines, and Dockerized services
-- **Problem Solving:** 438 LeetCode solved (Knight, 1884 rating), 175+ Code360, and 75+ GeeksforGeeks
+- **Problem Solving:** 439 LeetCode solved (Knight, 1884 rating), 175+ Code360, and 75+ GeeksforGeeks
 - **Availability:** Final-year placement candidate open to Data Science, Machine Learning Engineering, and Data Analytics roles
 
 ```python
@@ -194,7 +194,7 @@ class PrakharPurwar:
 
 </div>
 
-- **LeetCode:** 438 Solved (`142` Easy · `211` Medium · `85` Hard) · **Knight** (`1884` Rating, Top `5.27%`) ([Profile](https://leetcode.com/u/eZci8M0apV/))
+- **LeetCode:** 439 Solved (`142` Easy · `212` Medium · `85` Hard) · **Knight** (`1884` Rating, Top `5.27%`) ([Profile](https://leetcode.com/u/eZci8M0apV/))
 - **Code360:** 175+ Problems Solved ([Profile](https://www.naukri.com/code360/profile/41cdd315-1bab-44cc-b4ea-1193ceececbd))
 - **GeeksforGeeks:** 75+ Problems Solved
 
@@ -285,4 +285,3 @@ Open to **Data Science, Machine Learning, and Data Analytics** internships, full
 <sub><b>"Clean data, rigorous evaluation, and models built to solve real problems."</b></sub>
 
 </div>
-
