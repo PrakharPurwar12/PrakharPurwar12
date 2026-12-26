@@ -285,3 +285,4 @@ Open to **Data Science, Machine Learning, and Data Analytics** internships, full
 <sub><b>"Clean data, rigorous evaluation, and models built to solve real problems."</b></sub>
 
 </div>
+
