@@ -68,11 +68,18 @@
       "total_forks": 2,
       "recent_repos": [
         {
+          "name": "FairSplit",
+          "url": "https://github.com/PrakharPurwar12/FairSplit",
+          "language": "JavaScript",
+          "stars": 2,
+          "pushed_at": "2026-12-28"
+        },
+        {
           "name": "Programming_Practice",
           "url": "https://github.com/PrakharPurwar12/Programming_Practice",
           "language": "Jupyter Notebook",
           "stars": 2,
-          "pushed_at": "2026-12-27"
+          "pushed_at": "2026-12-28"
         },
         {
           "name": "INT333-DevOps-Advanced-Configuration-management",
@@ -80,13 +87,6 @@
           "language": "—",
           "stars": 0,
           "pushed_at": "2026-12-09"
-        },
-        {
-          "name": "FairSplit",
-          "url": "https://github.com/PrakharPurwar12/FairSplit",
-          "language": "JavaScript",
-          "stars": 2,
-          "pushed_at": "2026-11-30"
         },
         {
           "name": "Car-Price-Prediction-Model",
@@ -104,12 +104,12 @@
         }
       ],
       "status": "ok",
-      "last_updated": "2026-12-28T04:04:24Z"
+      "last_updated": "2026-12-28T15:15:01Z"
     },
     "leetcode": {
       "username": "eZci8M0apV",
-      "total_solved": 441,
-      "easy_solved": 144,
+      "total_solved": 442,
+      "easy_solved": 145,
       "medium_solved": 212,
       "hard_solved": 85,
       "contest_rating": 1884,
@@ -117,7 +117,7 @@
       "top_percentage": 5.27,
       "badge": "Knight",
       "status": "ok",
-      "last_updated": "2026-12-28T04:04:24Z"
+      "last_updated": "2026-12-28T15:15:02Z"
     }
   }
 }
