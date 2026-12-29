@@ -258,8 +258,8 @@ class PrakharPurwar:
 
 | Repository | Primary Language | Stars | Last Pushed |
 | :--- | :--- | --: | :--- |
-| [FairSplit](https://github.com/PrakharPurwar12/FairSplit) | JavaScript | 2 | 2026-12-28 |
 | [Programming_Practice](https://github.com/PrakharPurwar12/Programming_Practice) | Jupyter Notebook | 2 | 2026-12-28 |
+| [FairSplit](https://github.com/PrakharPurwar12/FairSplit) | JavaScript | 2 | 2026-12-28 |
 | [INT333-DevOps-Advanced-Configuration-management](https://github.com/PrakharPurwar12/INT333-DevOps-Advanced-Configuration-management) | — | 0 | 2026-12-09 |
 | [Car-Price-Prediction-Model](https://github.com/PrakharPurwar12/Car-Price-Prediction-Model) | Jupyter Notebook | 2 | 2026-11-17 |
 | [loan-underwriting-agents](https://github.com/PrakharPurwar12/loan-underwriting-agents) | Python | 0 | 2026-11-13 |

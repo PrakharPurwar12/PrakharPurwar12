@@ -68,16 +68,16 @@
       "total_forks": 2,
       "recent_repos": [
         {
-          "name": "FairSplit",
-          "url": "https://github.com/PrakharPurwar12/FairSplit",
-          "language": "JavaScript",
+          "name": "Programming_Practice",
+          "url": "https://github.com/PrakharPurwar12/Programming_Practice",
+          "language": "Jupyter Notebook",
           "stars": 2,
           "pushed_at": "2026-12-28"
         },
         {
-          "name": "Programming_Practice",
-          "url": "https://github.com/PrakharPurwar12/Programming_Practice",
-          "language": "Jupyter Notebook",
+          "name": "FairSplit",
+          "url": "https://github.com/PrakharPurwar12/FairSplit",
+          "language": "JavaScript",
           "stars": 2,
           "pushed_at": "2026-12-28"
         },
@@ -104,7 +104,7 @@
         }
       ],
       "status": "ok",
-      "last_updated": "2026-12-28T15:15:01Z"
+      "last_updated": "2026-12-29T01:23:42Z"
     },
     "leetcode": {
       "username": "eZci8M0apV",
@@ -117,7 +117,7 @@
       "top_percentage": 5.27,
       "badge": "Knight",
       "status": "ok",
-      "last_updated": "2026-12-28T15:15:02Z"
+      "last_updated": "2026-12-29T01:23:42Z"
     }
   }
 }
