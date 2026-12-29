@@ -104,20 +104,20 @@
         }
       ],
       "status": "ok",
-      "last_updated": "2026-12-29T14:19:05Z"
+      "last_updated": "2026-12-29T22:57:43Z"
     },
     "leetcode": {
       "username": "eZci8M0apV",
-      "total_solved": 442,
+      "total_solved": 443,
       "easy_solved": 145,
       "medium_solved": 212,
-      "hard_solved": 85,
+      "hard_solved": 86,
       "contest_rating": 1884,
       "global_ranking": 46103,
       "top_percentage": 5.27,
       "badge": "Knight",
       "status": "ok",
-      "last_updated": "2026-12-29T14:19:06Z"
+      "last_updated": "2026-12-29T22:57:43Z"
     }
   }
 }
