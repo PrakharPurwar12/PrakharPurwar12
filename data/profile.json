@@ -72,7 +72,7 @@
           "url": "https://github.com/PrakharPurwar12/Programming_Practice",
           "language": "Jupyter Notebook",
           "stars": 2,
-          "pushed_at": "2026-12-30"
+          "pushed_at": "2026-12-31"
         },
         {
           "name": "FairSplit",
@@ -104,12 +104,12 @@
         }
       ],
       "status": "ok",
-      "last_updated": "2026-12-31T13:43:32Z"
+      "last_updated": "2026-12-31T22:59:37Z"
     },
     "leetcode": {
       "username": "eZci8M0apV",
-      "total_solved": 444,
-      "easy_solved": 146,
+      "total_solved": 445,
+      "easy_solved": 147,
       "medium_solved": 212,
       "hard_solved": 86,
       "contest_rating": 1884,
@@ -117,7 +117,7 @@
       "top_percentage": 5.27,
       "badge": "Knight",
       "status": "ok",
-      "last_updated": "2026-12-31T13:43:33Z"
+      "last_updated": "2026-12-31T22:59:38Z"
     }
   }
 }
